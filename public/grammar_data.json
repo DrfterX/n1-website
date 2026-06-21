@@ -1,0 +1,6683 @@
+[
+  {
+    "id": 1,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～をめぐって",
+    "def": "解说：表示“以……为中心”“与……相关联”的意思。",
+    "examples": [
+      {
+        "jp": "この問題について賛否が分かれており、世論をめぐって大きな議論が行われている。",
+        "cn": "围绕这个问题赞成和反对意见分歧，舆论引发了激烈的争论。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0001_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0001_N1.mp3"
+  },
+  {
+    "id": 2,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～はもとより",
+    "def": "解说：列举事项时，先把理所当然的事项用“～はもとより”举出来，后面再推而广之。多用于书面语，表示“自不必说”的意思。",
+    "examples": [
+      {
+        "jp": "社長はもちろんのこと、社員はもとより、家族までがこの計画に賛成している。",
+        "cn": "不仅社长本人，全体员工乃至家属都赞成这项计划。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0002_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0002_N1.mp3"
+  },
+  {
+    "id": 3,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に及ぶ",
+    "def": "解说：谈到事态的影响及程度之大时用“～に及ぶ”的说法。主要接在数字后面，有时也用于广度、大小等具体内容。表示“达到”的意思。",
+    "examples": [
+      {
+        "jp": "彼の実力は業界に及ぶほど有名になった。",
+        "cn": "他的实力已经名扬整个业界。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0003_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0003_N1.mp3"
+  },
+  {
+    "id": 4,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ならではの～",
+    "def": "解说：表示“非它不可的……”，常用句型“名词＋ならではの～”。",
+    "examples": [
+      {
+        "jp": "日本の伝統文化ならではの美しさを感じる旅行だった。",
+        "cn": "这是一次能感受到日本传统文化独特之美的旅行。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0004_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0004_N1.mp3"
+  },
+  {
+    "id": 5,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "思わず",
+    "def": "解说：副词，表示“情不自禁”“不知不觉”的意思。",
+    "examples": [
+      {
+        "jp": "彼の話す面白いジョークに、思わずみんなで笑ってしまった。",
+        "cn": "他讲的有趣笑话让大家不由自主地笑了起来。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0005_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0005_N1.mp3"
+  },
+  {
+    "id": 6,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ずくめ",
+    "def": "解说：“名词＋ずくめ”表示“类似情况有很多”“没有例外”。",
+    "examples": [
+      {
+        "jp": "彼は黒ずくめの服装で会議に参加した。",
+        "cn": "他穿了一身黑色的衣服参加了会议。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0006_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0006_N1.mp3"
+  },
+  {
+    "id": 7,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～た",
+    "def": "あと/のち\n後、～\n解说：表示前项事件之后又发生了后项的动作、事态。这里的“後”既可以读作“のち”，又可以读作“あと”。但“～た後で”的“”只读\n“あと”。“……之后”的意思。",
+    "examples": [
+      {
+        "jp": "夕食を食べた後で、家族で映画を見ることにした。",
+        "cn": "吃完晚饭后，我们决定一起看电影。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0007_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0007_N1.mp3"
+  },
+  {
+    "id": 8,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～にとどまらず",
+    "def": "解说：表示不限定对象。“不仅”的意思。",
+    "examples": [
+      {
+        "jp": "その発明は医学の世界にとどまらず、工業にも大きな影響を与えた。",
+        "cn": "这项发明不仅在医学领域产生了影响，也影响了工业界。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0008_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0008_N1.mp3"
+  },
+  {
+    "id": 9,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に応えて",
+    "def": "解说：表示“采取所期待、要求的行动”的意思。前接名词。",
+    "examples": [
+      {
+        "jp": "顧客からの要望に応じて、新製品の機能を強化した。",
+        "cn": "响应顾客的要求，增强了新产品的功能。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0009_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0009_N1.mp3"
+  },
+  {
+    "id": 10,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "“～といわれる”、“といわれている”「不明确指出主体的例子」",
+    "def": "解说：两者均表示“人们都那样说”的意思。这些表达往往不明确指出动作主体。可翻译为“人们都说”。",
+    "examples": [
+      {
+        "jp": "この映画は今年最高の作品といわれている。",
+        "cn": "这部电影被称为今年最好的作品。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0010_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0010_N1.mp3"
+  },
+  {
+    "id": 11,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～こともあって",
+    "def": "解说：“小句（简体形式）＋こともあって”是表示只举出其中之一加以叙述，暗含其他原因的用法。“因为”的意思。",
+    "examples": [
+      {
+        "jp": "経験豊富な彼のこともあって、プロジェクトは順調に進んだ。",
+        "cn": "因为有经验丰富的他参与，项目进展顺利。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0011_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0011_N1.mp3"
+  },
+  {
+    "id": 12,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～にも増して",
+    "def": "解说：表示“比……更加”的意思，与表示时间的名词一起使用。",
+    "examples": [
+      {
+        "jp": "彼女は去年にも増して美しくなった。",
+        "cn": "她比去年更加美丽了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0012_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0012_N1.mp3"
+  },
+  {
+    "id": 13,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～きる",
+    "def": "解说;接续为“动词ます形去ます＋きる”的形式。表示①某种状态程度很高，即“完全……”“极其……”②将某种行为进行到底，即“把……\n做完”。",
+    "examples": [
+      {
+        "jp": "三日間歩ききって、やっと山頂にたどり着いた。",
+        "cn": "走了整整三天，终于到达了山顶。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0013_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0013_N1.mp3"
+  },
+  {
+    "id": 14,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～を数える",
+    "def": "解说：表示“合计数量为……”，主要用于强调数量之多。",
+    "examples": [
+      {
+        "jp": "彼の成功は指を数えるほどしかない。",
+        "cn": "他的成功屈指可数。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0014_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0014_N1.mp3"
+  },
+  {
+    "id": 15,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に関係なく",
+    "def": "解说：常用“A＋に関係なく＋B”的句型，表示“A 对B 的实现没有影响。”",
+    "examples": [
+      {
+        "jp": "年齢に関係なく、誰でもこのコースを受講することができる。",
+        "cn": "不论年龄大小，任何人都可以参加这个课程。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0015_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0015_N1.mp3"
+  },
+  {
+    "id": 16,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ないまでも、～",
+    "def": "解说：前面接动词的否定形式，表示“即使不……，也……”。",
+    "examples": [
+      {
+        "jp": "その計画は完全ではないにしても、まずまずの出来だ。",
+        "cn": "那个计划即使不算完美，也还说得过去。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0016_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0016_N1.mp3"
+  },
+  {
+    "id": 17,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "あえて",
+    "def": "解说：副词，表示“不顾困难而有意地”。",
+    "examples": [
+      {
+        "jp": "あえて危険な道を避けて、安全なルートを選ぶべきだろう。",
+        "cn": "应该刻意避开危险的道路，选择安全的路线。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0017_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0017_N1.mp3"
+  },
+  {
+    "id": 18,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～と並ぶ～",
+    "def": "解说：表示“与……比肩”的意思。前面列举比较对象，后面表明比较的内容。",
+    "examples": [
+      {
+        "jp": "富士山は世界と並ぶ有名な観光地として知られている。",
+        "cn": "富士山是举世闻名的旅游胜地之一。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0018_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0018_N1.mp3"
+  },
+  {
+    "id": 19,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～抜く",
+    "def": "解说：“动词ます形去掉ます＋抜く”。表示①“……到底”②“彻底……”“极其……”。",
+    "examples": [
+      {
+        "jp": "彼は最後の力を振り絞ってゴールを抜いた。",
+        "cn": "他使出最后的力气冲过了终点。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0019_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0019_N1.mp3"
+  },
+  {
+    "id": 20,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～込む",
+    "def": "解说：接续为“动词ます形去掉ます＋込む”。表示①动作者本人“进入”（中心动词为自动词）②作为动作的结果“进入”（中心动词为他动\n词）③充分进行④保持状态",
+    "examples": [
+      {
+        "jp": "彼女は考え込んで、なかなか答えを出さなかった。",
+        "cn": "她陷入沉思，迟迟没有给出答案。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0020_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0020_N1.mp3"
+  },
+  {
+    "id": 21,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "かけがえのない",
+    "def": "解说：表示“没有可替换的东西”“十分宝贵”。",
+    "examples": [
+      {
+        "jp": "健康はどんなお金とも引き替えにかわらないかけがえのないものだ。",
+        "cn": "健康是用任何金钱都无法交换的宝贵财富。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0021_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0021_N1.mp3"
+  },
+  {
+    "id": 22,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ものなら",
+    "def": "解说：“动词的可能形式＋ものなら”表示说话人或文章作者提出一种很难实现的假设，其后多为表示愿望的说法。“假如”的意思。",
+    "examples": [
+      {
+        "jp": "もし行けるものなら、ぜひ一度ヨーロッパを訪れてみたい。",
+        "cn": "如果能去的话，我真想再去欧洲一次。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0022_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0022_N1.mp3"
+  },
+  {
+    "id": 23,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～てみせる",
+    "def": "解说：表示①“把自己做的事展示给别人看”，②“表明自己的强烈意志或决心。”",
+    "examples": [
+      {
+        "jp": "最後に全力で走りきってみせるつもりだ。",
+        "cn": "我打算最后全力跑完给大家看。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0023_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0023_N1.mp3"
+  },
+  {
+    "id": 24,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "もう少しで～ところだった",
+    "def": "解说：“动词基本型＋ところだった”表示与现实相反的假设。“差点儿……”的意思。",
+    "examples": [
+      {
+        "jp": "もう少しで電車に乗り遅れるところだった。",
+        "cn": "差一点就赶不上电车了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0024_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0024_N1.mp3"
+  },
+  {
+    "id": 25,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に達する/～に上る「数值表达方式」",
+    "def": "解说：二者都是说明数值的表达方式，表示说话人对该数值的评价。都是“达到”的意思。\n“～に達する”表示该数值或数量达到了一定的地步或级别。\n“～に上る”则表示作为结果该数量是一个较大的数值。",
+    "examples": [
+      {
+        "jp": "今年の国内総生産が三百万億円に達すると予測されている。",
+        "cn": "预计今年国内生产总值将达到三百万亿日元。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0025_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0025_N1.mp3"
+  },
+  {
+    "id": 26,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ず",
+    "def": "解说：“～ず”是书面语，意思语“～ないで”相同，接续为“动词ない形去ない＋ず”的形式。サ变动词在后续接“ず”时变成“せず”的\n形式。“不……”的意思。",
+    "examples": [
+      {
+        "jp": "母の病気を心配せずにおれなかった。",
+        "cn": "我无法不担心母亲的病情。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0026_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0026_N1.mp3"
+  },
+  {
+    "id": 27,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "目の当たりにする",
+    "def": "解说：表示“直接看到”。多用于人们较少能看到的灾难或事故情况。",
+    "examples": [
+      {
+        "jp": "原発事故の実態を目の当たりにして、技術の安全保障の重要性を痛感した。",
+        "cn": "亲眼目睹了核事故的真实情况，深刻感受到了技术安全保障的重要性。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0027_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0027_N1.mp3"
+  },
+  {
+    "id": 28,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ばかりは",
+    "def": "解说：前接名词，表示限定，“别的且不论，就只……”意思。",
+    "examples": [
+      {
+        "jp": "自分の子供が負けることばかりは許せない。",
+        "cn": "唯独自己的孩子输了是无法接受的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0028_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0028_N1.mp3"
+  },
+  {
+    "id": 29,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～（よ）うがない",
+    "def": "解说：“动词ます形去掉ます＋（よ）うがない”“サ变动词＋の＋しようがない”，表示“虽然想那样，但是做不到”。",
+    "examples": [
+      {
+        "jp": "雨が降っていては散歩しようがない。",
+        "cn": "下着雨的话没法去散步。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0029_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0029_N1.mp3"
+  },
+  {
+    "id": 30,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "なるべく",
+    "def": "解说：副词，表示“如果可能的话希望那样做”“希望如此”。",
+    "examples": [
+      {
+        "jp": "今週末はなるべく早く帰るようにしています。",
+        "cn": "这周末我尽量早点回家。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0030_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0030_N1.mp3"
+  },
+  {
+    "id": 31,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に恵まれた～",
+    "def": "解说：前接名词，表示幸运地获得了很好地机会、才干、环境等。“被……眷顾”的意思。",
+    "examples": [
+      {
+        "jp": "豊かな自然に恵まれたこの土地は、素晴らしい観光地になっている。",
+        "cn": "这片被丰富自然资源眷顾的土地已成为优秀的旅游胜地。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0031_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0031_N1.mp3"
+  },
+  {
+    "id": 32,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～にも～",
+    "def": "解说：前接含疑问词的动词小句，表示在疑问词所包含的所有场合后续部分都成立。其中“にも”前的动词要用基本型。",
+    "examples": [
+      {
+        "jp": "小さな村ながらも、歴史和文化にも富んでいる。",
+        "cn": "虽然是小小村庄，却也富有历史和文化遗产。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0032_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0032_N1.mp3"
+  },
+  {
+    "id": 33,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "仮に～とする",
+    "def": "解说：表示“假设～”“假定～”。“とする”前多用动词的た形。",
+    "examples": [
+      {
+        "jp": "仮に失業したとしても、生活困窮しないように保険制度を整備する必要がある。",
+        "cn": "即使假设失业了，也需要完善保险制度以防生活困难。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0033_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0033_N1.mp3"
+  },
+  {
+    "id": 34,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～を除くと、～",
+    "def": "解说：“除く”是动词，意思是“除去”，多用于书面语。“～を除くと、～”前接名词。",
+    "examples": [
+      {
+        "jp": "一週間の日曜を除くと、六日間働くことになる。",
+        "cn": "除去周日，一周需要工作六天。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0034_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0034_N1.mp3"
+  },
+  {
+    "id": 35,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "すなわち",
+    "def": "解说：用于将名词替换为其他说法，意思相当于“即”“换言之”。",
+    "examples": [
+      {
+        "jp": "彼は会社の創業者であり、すなわち現在のCEOでもある。",
+        "cn": "他是公司的创始人，也就是现任CEO。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0035_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0035_N1.mp3"
+  },
+  {
+    "id": 36,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～は言うに及ばず",
+    "def": "解说：相当于“不要说……”，是书面语表达。",
+    "examples": [
+      {
+        "jp": "この問題は日本語は言うに及ばず、英語でも難しい。",
+        "cn": "这个问题不用说日语，连英语都很难。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0036_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0036_N1.mp3"
+  },
+  {
+    "id": 37,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～てはならない",
+    "def": "解说：“动词て形＋はならない”式表示禁止的表达方式。此句型为书面语表达。“不能、不得”的含义。",
+    "examples": [
+      {
+        "jp": "交通規則を守ってはならないという決まりはない。",
+        "cn": "并没有不准遵守交通规则的规定。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0037_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0037_N1.mp3"
+  },
+  {
+    "id": 38,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～（よ）うにも～ない",
+    "def": "解说：“动词意志形＋にも＋动词可能形式的ない形”意思是“尽量必要却无法办到”“想做却做不到”。",
+    "examples": [
+      {
+        "jp": "忙しくて、友達に会いようにも会えない。",
+        "cn": "太忙了，即便想见朋友也见不到。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0038_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0038_N1.mp3"
+  },
+  {
+    "id": 39,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～たきり",
+    "def": "解说：“动词た形＋きり”意思是“在实施前一动作、行为后，没有实施下一步的相应行为或动作”。",
+    "examples": [
+      {
+        "jp": "彼は東京へ行ったきり、帰ってこない。",
+        "cn": "他去了东京之后就再也没回来。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0039_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0039_N1.mp3"
+  },
+  {
+    "id": 40,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～極まりない",
+    "def": "解说：意思是“极为……”。前接名词或二类形容词。用于特别有意外性的词语，多表示不好的意思。",
+    "examples": [
+      {
+        "jp": "彼の無作法さは極まれりといっていい。",
+        "cn": "他的无礼程度可以说无以复加了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0040_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0040_N1.mp3"
+  },
+  {
+    "id": 41,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～途中で",
+    "def": "解说：“名词＋の＋途中で”“动词基本型＋途中で”的形式，表示某种行为正在进行期间发生了别的行为。“在……的中途”的意思。",
+    "examples": [
+      {
+        "jp": "料理を作っている途中で電話がかかってきた。",
+        "cn": "正在做饭的时候电话来了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0041_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0041_N1.mp3"
+  },
+  {
+    "id": 42,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "“反面、～”和“他方、～”",
+    "def": "解说：“反面”表示“同一事物存在不同的两个方面”，可以用在句中连接下文，还可以用在句首。用于句中时，使用“小句（简体形）＋反\n面”的形式。\n语法“他方”一般采用“一方～、他方～”的形式，是对照两方面情况时使用的连词，多数情况下前后主语不同。",
+    "examples": [
+      {
+        "jp": "彼女は優しい反面、怒ると怖い。",
+        "cn": "她温柔的一面是有的，但生气时很可怕。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0042_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0042_N1.mp3"
+  },
+  {
+    "id": 43,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～向けて",
+    "def": "解说：前接名词，表示“朝着……方向”，“以……为对象或目标”。",
+    "examples": [
+      {
+        "jp": "若い世代向けにわかりやすい説明書を製作した。",
+        "cn": "为年轻一代制作了易懂的说明手册。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0043_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0043_N1.mp3"
+  },
+  {
+    "id": 44,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に伴い",
+    "def": "解说：表示“由于一方面的变化，另一方面也跟着变化”。使用“名词＋に伴い”“动词基本型＋（の）＋に伴い”的句型。“随着……”的意\n思。",
+    "examples": [
+      {
+        "jp": "人口減少に伴い、地方の過疎化が進んでいる。",
+        "cn": "随着人口减少，地方人口稀少化现象日益加剧。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0044_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0044_N1.mp3"
+  },
+  {
+    "id": 45,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～についで",
+    "def": "解说：前接名词，表示“紧随其后”“紧接着”。",
+    "examples": [
+      {
+        "jp": "春についで夏が一番暑い季節である。",
+        "cn": "春天之后夏天是最热的季节。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0045_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0045_N1.mp3"
+  },
+  {
+    "id": 46,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～済み",
+    "def": "解说：部分サ变动词词干后接“済み”表示已经完成。“……完”的意思。",
+    "examples": [
+      {
+        "jp": "料金は前払い済みですので、当日はお支払いの必要はありません。",
+        "cn": "费用已预付，当天无需付款。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0046_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0046_N1.mp3"
+  },
+  {
+    "id": 47,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～（よ）うというものだ",
+    "def": "解说：用“动词意志形＋というもの”的形式表示“以……为目的（想出来的东西）”。",
+    "examples": [
+      {
+        "jp": "そんなことをして何になろうというものだ。",
+        "cn": "做那种事又有什么意义呢。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0047_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0047_N1.mp3"
+  },
+  {
+    "id": 48,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～が見込める",
+    "def": "解说：“～を見込める”的意思是“预测推算”。“～が見込める”是其可能形式。",
+    "examples": [
+      {
+        "jp": "新たな市場開拓により、売上高の拡大が見込まれる。",
+        "cn": "通过开拓新市场，有望实现销售增长。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0048_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0048_N1.mp3"
+  },
+  {
+    "id": 49,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "ご覧にいれる",
+    "def": "解说：“ご覧にいれる”是“”的自谦形式。表示“给……看”的意思。",
+    "examples": [
+      {
+        "jp": "お客様にご覧に入れるため、新しいコレクションを作成しました。",
+        "cn": "为了让客户欣赏，我们制作了新的收藏品。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0049_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0049_N1.mp3"
+  },
+  {
+    "id": 50,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "いまいち",
+    "def": "解说：表示“与本来期待的结果或状况稍有差距”，既可以做副词，又可以做名词。“差一点儿”的意思。",
+    "examples": [
+      {
+        "jp": "今日の授業はちょっとよくわからなくて、いまいち納得いかない。",
+        "cn": "今天的课有点不明白，总觉得不太理解。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0050_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0050_N1.mp3"
+  },
+  {
+    "id": 51,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～とはいえ～",
+    "def": "解说：表示用于在承认前项叙述的同时，叙述与之相反的事项。相当于汉语的“虽说……但是……”。",
+    "examples": [
+      {
+        "jp": "日本語は難しいとはいえ、楽しみながら勉強すれば必ず上達する。",
+        "cn": "日语虽然难，但快乐学习一定能进步。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0051_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0051_N1.mp3"
+  },
+  {
+    "id": 52,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "いかんなく",
+    "def": "解说：表示“把一切毫无保留地”的意思。前面多为能力、才能、经验等名词。",
+    "examples": [
+      {
+        "jp": "彼は持ち前の力をいかんなく発揮して優勝した。",
+        "cn": "他充分发挥了自己的实力，获得了冠军。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0052_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0052_N1.mp3"
+  },
+  {
+    "id": 53,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "こんな（に）～ことはない",
+    "def": "解说：表示程度非常高，“没有比……再……的了”。“～”部分一般为表示情感的一类形容词、二类形容词以及动词。",
+    "examples": [
+      {
+        "jp": "こんな嬉しいことはない。",
+        "cn": "没有比这更高兴的事了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0053_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0053_N1.mp3"
+  },
+  {
+    "id": 54,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ようによっては",
+    "def": "解说：接在“动词ます形去掉ます”的形式后，表示“根据不同的做法会产生不同的结果”。",
+    "examples": [
+      {
+        "jp": "使い方によってはとても危険な道具だ。",
+        "cn": "根据使用方法的不同，这可能是非常危险的工具。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0054_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0054_N1.mp3"
+  },
+  {
+    "id": 55,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "たとえ～だけでも～",
+    "def": "解说：表示“即使……也……”的意思。",
+    "examples": [
+      {
+        "jp": "たとえ一人の市民の声であっても国政に反映されるべきだ。",
+        "cn": "即使是一个市民的声音也应该反映到国家政治中。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0055_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0055_N1.mp3"
+  },
+  {
+    "id": 56,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～て間もない",
+    "def": "解说：接在动词て形后，用于修饰后面的名词。“……不久之后”的意思。",
+    "examples": [
+      {
+        "jp": "日本に来て間もないころは言葉が全然わからなかった。",
+        "cn": "刚来日本不久的时候完全听不懂语言。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0056_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0056_N1.mp3"
+  },
+  {
+    "id": 57,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ともなると、～",
+    "def": "解说：“名词＋ともなると、～”表示时间或人、物处于区别于其他的特别状态。“一旦到了……就……”的意思。",
+    "examples": [
+      {
+        "jp": "社長ともなると、毎日のスケジュールが一杯で休みがない。",
+        "cn": "身为社长每天的日程排得满满的基本没有休息。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0057_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0057_N1.mp3"
+  },
+  {
+    "id": 58,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～をよそに、～",
+    "def": "解说：书面语，表示“不顾”的意思。",
+    "examples": [
+      {
+        "jp": "寒さをよそに、朝から市場は活気に満ちている。",
+        "cn": "不顾严寒一大早市场就充满生机。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0058_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0058_N1.mp3"
+  },
+  {
+    "id": 59,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～はおろか、～",
+    "def": "解说：表示“不用说的事情”“当然的事情”，强调后项事情的表达方式，不用于论文等客观性文章。",
+    "examples": [
+      {
+        "jp": "彼は高価な車はおろか、高級ブランド品にも興味を示さない。",
+        "cn": "他不但对高档车没兴趣连高级品牌商品也不感兴趣。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0059_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0059_N1.mp3"
+  },
+  {
+    "id": 60,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～てもかまわない",
+    "def": "解说：前接动词て形，表示“别管……”的意思。",
+    "examples": [
+      {
+        "jp": "ここで写真を撮ってもかまいません。",
+        "cn": "在这里拍照也可以。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0060_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0060_N1.mp3"
+  },
+  {
+    "id": 61,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～てならない",
+    "def": "解说：表示“那种情绪不可抑制”，接在表自发意义的动词及表示情感的一类形容词和二类形容词后。",
+    "examples": [
+      {
+        "jp": "彼が約束を破ってしまい、皆を困らせるてならない事態になった。",
+        "cn": "他违背了约定造成了让大家为难的局面。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0061_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0061_N1.mp3"
+  },
+  {
+    "id": 62,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～により～",
+    "def": "解说：意思与“～によって”相同，但书面语色彩更强些。“根据”的意思。",
+    "examples": [
+      {
+        "jp": "地震により交通機関が大いに混乱した。",
+        "cn": "由于地震交通系统出现了严重混乱。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0062_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0062_N1.mp3"
+  },
+  {
+    "id": 63,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "なぜ～かというと～からだ/なぜかというと～からだ",
+    "def": "解说：在陈述某事项相关的理由时，使句子简短结束，并实现对理由的强调。“为什么……呢？这是因为……”",
+    "examples": [
+      {
+        "jp": "なぜ彼が辞めたかというと、体調が悪かったからだ。",
+        "cn": "他之所以辞职，是因为身体不好。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0063_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0063_N1.mp3"
+  },
+  {
+    "id": 64,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～によらず",
+    "def": "解说：前接名词，表示“与……无关”。",
+    "examples": [
+      {
+        "jp": "個人の所得によらず税金を払う制度が議論されている。",
+        "cn": "正争论不管个人收入都要纳税的制度。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0064_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0064_N1.mp3"
+  },
+  {
+    "id": 65,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に限り",
+    "def": "解说：“A に限り，B”意思是“把范围仅仅现定于……”，表示B 部分的状态只有在A 的条件下才能成立。",
+    "examples": [
+      {
+        "jp": "この資格を取得した者に限り応募することができる。",
+        "cn": "只有取得此资格证书的人可以报名。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0065_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0065_N1.mp3"
+  },
+  {
+    "id": 66,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～あたり",
+    "def": "解说：接在表示单位的名词后，表示在该单位的范围内，相当于“每……”。",
+    "examples": [
+      {
+        "jp": "その件については私あたりにはわからない。",
+        "cn": "那件事我这种人不知道。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0066_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0066_N1.mp3"
+  },
+  {
+    "id": 67,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～のに対して、～",
+    "def": "解说：针对某个事项，对比两种不同情况时使用。接续形式为“小句（简体形式）＋の＋に対し”“名词/二类形容词＋である＋の＋に対し\nて”或“名词/二类形容词＋な＋の＋に対して”的形式。“与此相对”的意思。",
+    "examples": [
+      {
+        "jp": "男性のに対して女性の平均寿命の方が長いという統計がある。",
+        "cn": "有统计显示女性的平均寿命比男性长。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0067_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0067_N1.mp3"
+  },
+  {
+    "id": 68,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～を余儀なくされる",
+    "def": "解说：表示自己并不想这么做，但因各种原因不得不这么做。“不得不……”的意思。",
+    "examples": [
+      {
+        "jp": "自然災害によって退去を余儀なくされた住民がたくさんいる。",
+        "cn": "由于自然灾害被迫撤离的居民有很多。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0068_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0068_N1.mp3"
+  },
+  {
+    "id": 69,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～（よ）う",
+    "def": "解说：动词的意志形可以表示说话人的推测，主要用于书面语。",
+    "examples": [
+      {
+        "jp": "そろそろ出かけよう。",
+        "cn": "差不多该出门了吧。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0069_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0069_N1.mp3"
+  },
+  {
+    "id": 70,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～を機に",
+    "def": "369. ～を機に\n解说：表示“以……为契机”。接续为“名词＋を機に”“动词（简体形式）＋の＋を機に”。",
+    "examples": [
+      {
+        "jp": "今回の事件を機にセキュリティ対策を見直す必要がある。",
+        "cn": "以此次事件为契机有必要重新审视安全措施。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0070_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0070_N1.mp3"
+  },
+  {
+    "id": 71,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～を強いる",
+    "def": "370. ～を強いる\n解说：表示“强迫别人做某事”。",
+    "examples": [
+      {
+        "jp": "このような政策は国民に多大な負担を強いている。",
+        "cn": "这样的政策给国民施加了巨大的负担。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0071_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0071_N1.mp3"
+  },
+  {
+    "id": 72,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～と～では",
+    "def": "371. ～と～では\n解说：用于两项事物进行比较，并能发现较大差异。",
+    "examples": [
+      {
+        "jp": "都会と田舎では生活のリズムが全然違う。",
+        "cn": "城市和农村的生活节奏完全不同。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0072_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0072_N1.mp3"
+  },
+  {
+    "id": 73,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "お手数をおかけしました",
+    "def": "372. お手数をおかけしました\n解说：“お手数”表示做某事需要的动作、工作和数量，用于请求对方协助或对对方的帮助表示感谢。“给您添麻烦了”的意思。",
+    "examples": [
+      {
+        "jp": "お世話になっております。お手数をおかけしました。",
+        "cn": "承蒙关照给您添麻烦了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0073_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0073_N1.mp3"
+  },
+  {
+    "id": 74,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～てからというもの",
+    "def": "373. ～てからというもの\n解说：表示某个行为、发生某种变化后一直持续的某种状态。“从那以后”的意思。",
+    "examples": [
+      {
+        "jp": "彼女と別れてからというもの、仕事に集中できない。",
+        "cn": "自从和她分手之后，就无法集中精力工作了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0074_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0074_N1.mp3"
+  },
+  {
+    "id": 75,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "さながら",
+    "def": "374. さながら\n解说：与“まるで”一样，表示比喻，意思是“正如……”。接续为“さながら＋名词＋のようだ/のように”“名词＋さながらに＋动词”。",
+    "examples": [
+      {
+        "jp": "彼女の歌う声はさながら天使の声のようだ。",
+        "cn": "她的歌声宛如天使的声音一样美妙。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0075_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0075_N1.mp3"
+  },
+  {
+    "id": 76,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～といったところだ",
+    "def": "375. ～といったところだ\n解说：意思是“可以表达为……”，多于“まるで”“さながら”等搭配使用，用于某种比喻或改换一种更通俗的说法。",
+    "examples": [
+      {
+        "jp": "彼の推測は当たっていたといったところだ。",
+        "cn": "他的推测基本上说中了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0076_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0076_N1.mp3"
+  },
+  {
+    "id": 77,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "どうやら",
+    "def": "376. どうやら\n解说：表示“不太确定但总觉得……”。多用于“どうやら～らしい/ようだ”的形式。",
+    "examples": [
+      {
+        "jp": "どうやら天気はよさそうで外出するのに適している。",
+        "cn": "看来天气不错适合外出。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0077_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0077_N1.mp3"
+  },
+  {
+    "id": 78,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～がたい",
+    "def": "377. ～がたい\n解说：“动词ます形去掉ます＋がたい”意思是“难以进行某种动作。”",
+    "examples": [
+      {
+        "jp": "彼の言葉は信じがたい。",
+        "cn": "他的话让人难以置信。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0078_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0078_N1.mp3"
+  },
+  {
+    "id": 79,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～てこそ",
+    "def": "378. ～てこそ\n解说：“动词/动词可能形式的て形＋こそ”后接正面评价内容，表示“因做了某事才有意义，才产生好的结果。”",
+    "examples": [
+      {
+        "jp": "努力をしてこそ報われるという原則がある。",
+        "cn": "有一个原则是只有努力才会得到回报。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0079_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0079_N1.mp3"
+  },
+  {
+    "id": 80,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～と思いきや",
+    "def": "379. ～と思いきや\n解说：接续为“名词＋と思いきや”“小句（简体形式）＋と思いきや”，表示“以为……，但实际上不是”的意思。强调结果出乎意料。",
+    "examples": [
+      {
+        "jp": "元気そうだと思いきや実はかなり疲れていた。",
+        "cn": "看起来很有精神但实际上相当疲惫。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0080_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0080_N1.mp3"
+  },
+  {
+    "id": 81,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～とも、～",
+    "def": "380. ～とも、～\n解说：用于书面语，表示逆接的假定条件。接续为“动词意志形＋とも”、一类形容词将词尾的“い”变为“く”＋とも，动词ない形也用“～\nなくとも”的形式。“即使、即便”的意思。",
+    "examples": [
+      {
+        "jp": "彼は学生とも社会人とも違う独自の生活を送っている。",
+        "cn": "过着既不像学生也不像上班族的独特生活。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0081_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0081_N1.mp3"
+  },
+  {
+    "id": 82,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～を怠る",
+    "def": "381. ～を怠る\n解说：“名词＋怠る”的意思是“不做自己必须做的事情”。",
+    "examples": [
+      {
+        "jp": "健康管理を怠らないように心がけている。",
+        "cn": "注意不要疏忽健康管理。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0082_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0082_N1.mp3"
+  },
+  {
+    "id": 83,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "一口に～といっても、～",
+    "def": "382. 一口に～といっても、～\n解说：表示提到的词语所表达的含义深而广。“虽说都是……，但……”的意思。",
+    "examples": [
+      {
+        "jp": "一口に日本語といっても、方言がたくさんある。",
+        "cn": "虽说一口一个日语，但方言有很多。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0083_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0083_N1.mp3"
+  },
+  {
+    "id": 84,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に対応する",
+    "def": "383. ～に対応する\n解说：表示“根据状况的变化及对象采取相应的行动。”状况的变化及对象用“に”表示。“应对……”的意思。",
+    "examples": [
+      {
+        "jp": "最新の医療技術に対応する医師が不足している。",
+        "cn": "缺乏能适应最新医疗技术的医生。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0084_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0084_N1.mp3"
+  },
+  {
+    "id": 85,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～べき～",
+    "def": "384. ～べき～\n解说：“动词基本型＋べき＋名词”表示“适当”“有那样做的价值”。",
+    "examples": [
+      {
+        "jp": "若いうちは経験を積むべきことだ。",
+        "cn": "年轻时应该积累经验的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0085_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0085_N1.mp3"
+  },
+  {
+    "id": 86,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～は～に（は）欠かせない",
+    "def": "385. ～は～に（は）欠かせない\n解说：“欠かせない”以可能形式的否定形式表示“必要”的意思。这个语法表示不可欠缺的意思。",
+    "examples": [
+      {
+        "jp": "水は人間には欠かせないものだ。",
+        "cn": "水对人类来说是不可缺少的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0086_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0086_N1.mp3"
+  },
+  {
+    "id": 87,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に優しい",
+    "def": "386. ～に優しい\n解说：表示温和对待，从而引申出比喻不会产生不良影响的用法。“对……有益”的意思。",
+    "examples": [
+      {
+        "jp": "このホテルは子どもに優しいサービスを提供している。",
+        "cn": "这家酒店提供对儿童友好的服务。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0087_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0087_N1.mp3"
+  },
+  {
+    "id": 88,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～にしても",
+    "def": "387. ～にしても\n解说：前接名词，表示“从某一角度考虑问题也……”的意思。",
+    "examples": [
+      {
+        "jp": "雨が降るにしても、試合は続けられるだろう。",
+        "cn": "即使下雨，比赛应该也能继续进行。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0088_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0088_N1.mp3"
+  },
+  {
+    "id": 89,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "遅かれ早かれ",
+    "def": "388. 遅かれ早かれ\n解说：相当于汉语的“迟早”的意思。",
+    "examples": [
+      {
+        "jp": "遅かれ早かれ真実は明らかにされるだろう。",
+        "cn": "迟早真相会大白于天下的吧。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0089_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0089_N1.mp3"
+  },
+  {
+    "id": 90,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "一向～ない",
+    "def": "389. 一向～ない\n解说：与否定形式一起使用，表示“完全（不）……”。",
+    "examples": [
+      {
+        "jp": "試験の結果は一向に出てこない。",
+        "cn": "考试结果迟迟没有出来。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0090_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0090_N1.mp3"
+  },
+  {
+    "id": 91,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ならまだしも",
+    "def": "390. ～ならまだしも\n解说：“名词/动词基本型＋ならまだしも”，表示“前面的事还能应付，后面的事项就难对付了。”",
+    "examples": [
+      {
+        "jp": "小学生ならまだしも高校生になると自立心が芽生える。",
+        "cn": "如果是小学生就算了到了高中生就会萌发独立意识。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0091_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0091_N1.mp3"
+  },
+  {
+    "id": 92,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "この分だと、～",
+    "def": "391. この分だと、～\n解说：表示“这样下去的话，……”。",
+    "examples": [
+      {
+        "jp": "この分だと、明日には終わりそうだ。",
+        "cn": "照这个进度，明天应该能完成。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0092_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0092_N1.mp3"
+  },
+  {
+    "id": 93,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～っぱなしにする",
+    "def": "392. ～っぱなしにする\n解说：“动词ます形去ます＋っぱなしにする”，表示动作结束后维持在该状态。“一直……”的意思。",
+    "examples": [
+      {
+        "jp": "片付けっぱなしの部屋に住んでいると落ち着かない。",
+        "cn": "住在收拾完就不管的房间里会觉得不舒服。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0093_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0093_N1.mp3"
+  },
+  {
+    "id": 94,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～まま",
+    "def": "393. ～まま\n解说：接续为“一类形容词＋まま”“二类形容词＋な＋まま”“动词た形/ない形＋まま”“名词＋の＋まま”，表示该状态保持不变。“依旧，\n仍旧”的意思。\n“～に連なる”和“～につながる”\n解说：“連なる”有三个含义。①排成一列没有间断。②为某集体的一员③出席某会议。\n“つながる”也有三个意思。①几个互相分开的事物聚集到一起，成了一个事物。②两个以上的事物由于某种关系而联系到了一起。③几个\n事物连成一串的状态。",
+    "examples": [
+      {
+        "jp": "そのままの状態でも問題は発生していない。",
+        "cn": "就那样的状态下也没有出现问题。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0094_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0094_N1.mp3"
+  },
+  {
+    "id": 95,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "あながち～ない",
+    "def": "394. あながち～ない\n解说：“あながち”与句尾否定形式相呼应，表示“某主张或判断不能完全肯定”。",
+    "examples": [
+      {
+        "jp": "あながち嘘ではないとも言える発言だった。",
+        "cn": "那番话可以说并非完全不是谎言。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0095_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0095_N1.mp3"
+  },
+  {
+    "id": 96,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "“～を～として”“～を～に”",
+    "def": "395. “～を～として”“～を～に”\n解说：“名1 を名2 とする”与“名1 を名2 にする”都表示“把名1 按照名2 的性质来对待”。可译为“把……当做……”。",
+    "examples": [
+      {
+        "jp": "彼をリーダーとしてプロジェクトを進める。",
+        "cn": "以他为组长推进项目。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0096_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0096_N1.mp3"
+  },
+  {
+    "id": 97,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～させられる（使役被动形式）",
+    "def": "396. ～させられる（使役被动形式）\n解说：使役形式表达的内容进一步加上被动叫做“使役被动形式”。表示自己本不希望做某事，但被迫做了某事。",
+    "examples": [
+      {
+        "jp": "先生に歌わされて恥ずかしかった。",
+        "cn": "被老师要求唱歌，觉得很不好意思。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0097_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0097_N1.mp3"
+  },
+  {
+    "id": 98,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～を受けて、～",
+    "def": "397. ～を受けて、～\n解说：用于听取了针对自己的意见后，在此基础上经过研究采取行动。可译为“根据，接受”。",
+    "examples": [
+      {
+        "jp": "被害報告を受けて消防隊が出動した。",
+        "cn": "接到灾情报告后消防队出动了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0098_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0098_N1.mp3"
+  },
+  {
+    "id": 99,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～か否かで～",
+    "def": "398. ～か否かで～\n解说：书面语，表示“以是否……为理由”。",
+    "examples": [
+      {
+        "jp": "成功するか否かで将来が決まる。",
+        "cn": "成功与否将决定未来。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0099_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0099_N1.mp3"
+  },
+  {
+    "id": 100,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～まみれ",
+    "def": "399. ～まみれ\n解说：接在名词后面，表示整体都沾满的意思。带有因此被弄脏，或呈现不好状态的意思。可译为“满是，沾满”。",
+    "examples": [
+      {
+        "jp": "彼は泥まみれになって働いていた。",
+        "cn": "他满身是泥地干着活。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0100_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0100_N1.mp3"
+  },
+  {
+    "id": 101,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "だが",
+    "def": "400. だが\n解说：连词。表示转折，主要用于书面语。“可是”的意思。",
+    "examples": [
+      {
+        "jp": "天気予報は雨だと言っていた。だが、実際は晴れた。",
+        "cn": "天气预报说会下雨。但是，实际上晴天了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0101_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0101_N1.mp3"
+  },
+  {
+    "id": 102,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に満たない",
+    "def": "401. ～に満たない\n解说：“名词”表示达不到高名词所示基准或数值。“不满”的意思。",
+    "examples": [
+      {
+        "jp": "参加者は百名に満たないまま会議が始まった。",
+        "cn": "参与者不到一百人会议就开始了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0102_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0102_N1.mp3"
+  },
+  {
+    "id": 103,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ほど～ない",
+    "def": "402. ～ほど～ない\n解说：表示“没有比……更……了”",
+    "examples": [
+      {
+        "jp": "これほど美しい風景を見たのは初めてだ。",
+        "cn": "这是第一次看到这么美丽的风景。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0103_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0103_N1.mp3"
+  },
+  {
+    "id": 104,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "難儀する",
+    "def": "403. 難儀する\n解说：多以“名词＋に/で難儀する”“动词て形＋難儀する”的形式出现，表示颇费周折的意思。",
+    "examples": [
+      {
+        "jp": "子供の時に難儀したことを覚えている。",
+        "cn": "还记得小时候吃的苦。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0104_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0104_N1.mp3"
+  },
+  {
+    "id": 105,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～たとしても、～",
+    "def": "404. ～たとしても、～\n解说：“动词た形＋としても～”相当于汉语的“即使……也……”。",
+    "examples": [
+      {
+        "jp": "仮に失敗したとしても学びになるだろう。",
+        "cn": "就算失败了也会成为学习的经验。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0105_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0105_N1.mp3"
+  },
+  {
+    "id": 106,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～（よ）うとしない",
+    "def": "405. ～（よ）うとしない\n解说：“动词意志形”相当于汉语的“不想……”“不肯……”。",
+    "examples": [
+      {
+        "jp": "彼は謝ろうとしない。",
+        "cn": "他连道歉的意思都没有。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0106_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0106_N1.mp3"
+  },
+  {
+    "id": 107,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "息をつく",
+    "def": "406. 息をつく\n解说：①大口喘气②喘口气（放松）",
+    "examples": [
+      {
+        "jp": "長時間労働の後でようやく息をつくことができる。",
+        "cn": "长时间工作后终于可以喘口气了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0107_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0107_N1.mp3"
+  },
+  {
+    "id": 108,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～と題する",
+    "def": "407. ～と題する\n解说：意思是“以……为标题的……”。",
+    "examples": [
+      {
+        "jp": "この本は「私の冒険」と題されている。",
+        "cn": "这本书名为\"我的冒险\"。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0108_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0108_N1.mp3"
+  },
+  {
+    "id": 109,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～を務める",
+    "def": "408. ～を務める\n解说：表示“担当某项职务”的意思，多用“～を務める”的形式。",
+    "examples": [
+      {
+        "jp": "彼は会長を務めている団体が多い。",
+        "cn": "他担任会长的团体很多。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0109_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0109_N1.mp3"
+  },
+  {
+    "id": 110,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～や（否や）",
+    "def": "解说：表示“一……立刻”的意思。多用“动词基本型＋や（否や）”的形式。",
+    "examples": [
+      {
+        "jp": "彼は家を出るや否や、走り出した。",
+        "cn": "他一出家门就跑了起来。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0110_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0110_N1.mp3"
+  },
+  {
+    "id": 111,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "なんの～も～",
+    "def": "解说：“なんの”可写成“何の”用“なんの～も～ない”的形式强调否定。",
+    "examples": [
+      {
+        "jp": "なんの準備もせずに旅行に出かけてしまった。",
+        "cn": "什么都没准备就去旅行了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0111_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0111_N1.mp3"
+  },
+  {
+    "id": 112,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ほかない/～ほかはない",
+    "def": "解说：表示“除了……没有别的办法”，前面多接动词的基本型。",
+    "examples": [
+      {
+        "jp": "今からでは間に合わない。歩くほかない。",
+        "cn": "现在已经来不及了。只能步行了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0112_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0112_N1.mp3"
+  },
+  {
+    "id": 113,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "わりに",
+    "def": "解说：副词，表示程度稍微超过预想。“比较的”的意思。",
+    "examples": [
+      {
+        "jp": "価格は高いわりには品質がよくない。",
+        "cn": "价格高但质量却不太好。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0113_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0113_N1.mp3"
+  },
+  {
+    "id": 114,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "こうして",
+    "def": "解说：用于承前启后，叙述后项。多用在讲故事或回忆时用作归纳。“就这样”的意思。",
+    "examples": [
+      {
+        "jp": "こうして二人は出会い運命を変えていくことになる。",
+        "cn": "就这样两人相遇命运由此改变。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0114_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0114_N1.mp3"
+  },
+  {
+    "id": 115,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ことか",
+    "def": "解说：表示感动或感叹。以“小句（简体形式）＋ことか”的形式，多于“どんなに”搭配使用。",
+    "examples": [
+      {
+        "jp": "悲しみことか言葉では表せない。",
+        "cn": "那种悲痛之情无法用言语表达。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0115_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0115_N1.mp3"
+  },
+  {
+    "id": 116,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～のゆえに",
+    "def": "解说：多用于书面语，用“名词/二类形容词＋（の）ゆえに”的形式，表示“由于……”“因为……”。也用“动词/一类形容词（简体形式）\n＋（が）ゆえに”。",
+    "examples": [
+      {
+        "jp": "病気のゆえに欠席せざるを得なかった。",
+        "cn": "因为生病不得不缺席。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0116_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0116_N1.mp3"
+  },
+  {
+    "id": 117,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～に過ぎる",
+    "def": "解说：表示“过于……”的意思。",
+    "examples": [
+      {
+        "jp": "それは単なるおしゃべりに過ぎない。",
+        "cn": "那不过是闲谈而已。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0117_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0117_N1.mp3"
+  },
+  {
+    "id": 118,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "またの～",
+    "def": "解说：“また”是副词，用“またの＋名词”的形式，表示别的、下次、其他的意思。",
+    "examples": [
+      {
+        "jp": "また明日会いましょう。",
+        "cn": "明天再见吧。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0118_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0118_N1.mp3"
+  },
+  {
+    "id": 119,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "逆に～",
+    "def": "解说：“逆に”用作副词，表示与预想或期待的相反，可译为“反而”。",
+    "examples": [
+      {
+        "jp": "逆に考えると新しい発見があった。",
+        "cn": "换个角度想有了新的发现。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0119_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0119_N1.mp3"
+  },
+  {
+    "id": 120,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～とは思ってもみなかった/～なんて考えてもみなかった",
+    "def": "解说：表示对已经形成的实际情况以前完全没有想到的意思。用于“动词/一类形容词（简体形式）＋とは思ってもみなかった/～なんて考\nえてもみなかった“名词/二类形容词＋だ＋とは思ってもみなかった/なんて考えてもみなかった”的形式。可译为“没想到”。",
+    "examples": [
+      {
+        "jp": "彼がそんな優秀な成績を取るとは思ってもみなかった。",
+        "cn": "怎么也没想到他能取得那么优秀的成绩。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0120_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0120_N1.mp3"
+  },
+  {
+    "id": 121,
+    "level": "N1",
+    "lv_label": "N1",
+    "title": "～ばこそ",
+    "def": "解说：使用“动词ば形＋こそ”的形式，强调理由。句尾多伴随“～のだ”，“正因为”的意思。",
+    "examples": [
+      {
+        "jp": "彼がいるからこそ、このチームは強いのだ。",
+        "cn": "正因为有他在，这个团队才强大。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0121_N1.mp3"
+    ],
+    "audioFile": "grammar_audio/0121_N1.mp3"
+  },
+  {
+    "id": 122,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～のもと（で）",
+    "def": "解说：“もと”表示位置靠下的部位，“名词+のもと”可以表示支配关系，影响关系以及状况等。",
+    "examples": [
+      {
+        "jp": "先生のご指導のもとで無事に論文を完成させることができた。",
+        "cn": "在老师的指导下顺利完成了论文。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0122_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0122_N2.mp3"
+  },
+  {
+    "id": 123,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～のもとになる",
+    "def": "解说：表示成为某物体的原料的某种东西。",
+    "examples": [
+      {
+        "jp": "信頼関係は友情のもとになる。",
+        "cn": "信赖关系是友情的基础。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0123_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0123_N2.mp3"
+  },
+  {
+    "id": 124,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～一方（で）、～",
+    "def": "解说：“动词（基本形）+一方（で）,～”表示有两个不同的动作同时进行，且没有主次之分。",
+    "examples": [
+      {
+        "jp": "都会は発展している一方で地方の過疎化が進んでいる。",
+        "cn": "城市在发展同时地方人口稀少化也在进展。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0124_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0124_N2.mp3"
+  },
+  {
+    "id": 125,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～と同時に",
+    "def": "解说：“动词简体形/一类形容词+と同時に”与“二类形容词/名词+であると同時に”都表示两个不同事件同时成立，前后句可用不同主语。",
+    "examples": [
+      {
+        "jp": "電車のドアが開くと同時に乗客が一斉に乗り込んだ。",
+        "cn": "电车门一打开乘客们一拥而上。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0125_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0125_N2.mp3"
+  },
+  {
+    "id": 126,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～と思ったら、～",
+    "def": "解说：“动词（た形）+と思ったら”表示动作一发生就出现了意外的事情。",
+    "examples": [
+      {
+        "jp": "電話をかけと思ったら相手が留守だった。",
+        "cn": "打电话过去发现对方不在家。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0126_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0126_N2.mp3"
+  },
+  {
+    "id": 127,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～だらけ",
+    "def": "解说：“名词+だらけ”表示“～很多”“满是～”“沾满了～”等意思，通常为不好的事物。",
+    "examples": [
+      {
+        "jp": "部屋中にゴミだらけになって掃除が大変だった。",
+        "cn": "房间里到处都是垃圾打扫起来很费劲。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0127_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0127_N2.mp3"
+  },
+  {
+    "id": 128,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～というより（も）",
+    "def": "解说：“简体小句+というより（も）”表示用更确切的说法来表达主张或者为自己的表达换一种说法，后续常接副词“むしろ”，“与其…倒不\n如”。",
+    "examples": [
+      {
+        "jp": "彼の話は冗談というよりも半分本気だった。",
+        "cn": "他的话与其说是玩笑不如说是半认真。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0128_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0128_N2.mp3"
+  },
+  {
+    "id": 129,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ばかりで（は）なく～",
+    "def": "解说：“简体小句/名词+ばかりで（は）なく”表示不仅仅是这种要素，还有其他的。",
+    "examples": [
+      {
+        "jp": "彼は英語ばかりでなく、フランス語も話せる。",
+        "cn": "他不仅会说英语，还会说法语。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0129_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0129_N2.mp3"
+  },
+  {
+    "id": 130,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に関わる",
+    "def": "解说：用“名词1+に関わる+名词2”的形式，表示名词2 是和名词1 联系在一起的。",
+    "examples": [
+      {
+        "jp": "環境問題に関わる法律が改正された。",
+        "cn": "涉及环境问题的法律得到了修订。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0130_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0130_N2.mp3"
+  },
+  {
+    "id": 131,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～を境に",
+    "def": "解说：“A を境にB”用以表示以某件事为分水岭，前后状况变化很大。",
+    "examples": [
+      {
+        "jp": "転校を境に友達との関係がガラッと変わった。",
+        "cn": "转学为界和朋友的关系彻底变了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0131_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0131_N2.mp3"
+  },
+  {
+    "id": 132,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ずつ",
+    "def": "解说：表示在某动作反复进行时，一次动作所实现的数量或份量。如“2 人ずつ座る（每两个人一起坐）”。",
+    "examples": [
+      {
+        "jp": "毎日少しずつ勉強している。",
+        "cn": "每天一点一点地学习着。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0132_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0132_N2.mp3"
+  },
+  {
+    "id": 133,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～必ずしも～ない",
+    "def": "解说：表示部分否定或不强烈的否定。含有与预想不同，并非总是如此的含义。",
+    "examples": [
+      {
+        "jp": "必ずしも成功するとは限らないのがスポーツの世界だ。",
+        "cn": "体育界不一定会成功的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0133_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0133_N2.mp3"
+  },
+  {
+    "id": 134,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～をはじめ",
+    "def": "解说：“名词+を+はじめ～”表示列举出最具代表性的要素。",
+    "examples": [
+      {
+        "jp": "首相をはじめとする政府高官がこの行事に参加した。",
+        "cn": "首相和政府高官们参加了这次活动。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0134_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0134_N2.mp3"
+  },
+  {
+    "id": 135,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～といっても過言ではない",
+    "def": "解说：“简体小句+といっても過言ではない”表示不夸张，不夸大。“過言”意为“过分夸大的表达。”",
+    "examples": [
+      {
+        "jp": "彼の成功は奇跡といっても過言ではない。",
+        "cn": "说他的成功是奇迹也不为过。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0135_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0135_N2.mp3"
+  },
+  {
+    "id": 136,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～お伝えいただく",
+    "def": "解说：“お/ご＋动词去ます形＋いただく”是自己获益的表达方式“～してもらう”的自谦语。",
+    "examples": [
+      {
+        "jp": "お客様には直接お電話でお伝えいただきますようお願いいたします。",
+        "cn": "请客户直接通过电话告知我们。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0136_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0136_N2.mp3"
+  },
+  {
+    "id": 137,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ながら（も）",
+    "def": "解说：“动词去ます形”/形容词+ながら（も）除了表示同时进行外还有转折的用法。表示转折时后面多加“も”。",
+    "examples": [
+      {
+        "jp": "高齢化が進むながらも経済活動は維持されている。",
+        "cn": "尽管老龄化在进展但仍然维持着经济活动。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0137_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0137_N2.mp3"
+  },
+  {
+    "id": 138,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ままに",
+    "def": "解说：“动词（基本形）/表示动作或意志的名词+ままに”表示顺从该动作或意志。和“とおりに”意思相同。",
+    "examples": [
+      {
+        "jp": "昔のままの雰囲気が残っている古い街並みが好きだ。",
+        "cn": "喜欢保留着昔日氛围的老街道。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0138_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0138_N2.mp3"
+  },
+  {
+    "id": 139,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～なしで",
+    "def": "解说：“名词+なしで”表示在不具备本来该有或某种必须物品的状态下做某事。与“抜きで”意思相近。",
+    "examples": [
+      {
+        "jp": "なしで生活をすることはできないのが現代社会だ。",
+        "cn": "现代社会没有电就无法生活。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0139_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0139_N2.mp3"
+  },
+  {
+    "id": 140,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に加え（て）",
+    "def": "解说：“名词+に加え（て）”表示添加、附加。",
+    "examples": [
+      {
+        "jp": "健康に加え運動習慣も身につける必要がある。",
+        "cn": "除了健康还需要养成运动习惯。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0140_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0140_N2.mp3"
+  },
+  {
+    "id": 141,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～たびに",
+    "def": "解说：“动词（基本形）/名词の+たびに”表示“如果发生某件事，就会出现另一件事”或者“某个时刻总会发生某事”。",
+    "examples": [
+      {
+        "jp": "故郷に帰るたびに懐かしい思い出が蘇ってくる。",
+        "cn": "每次回到故乡怀念的回忆就会涌上心头。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0141_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0141_N2.mp3"
+  },
+  {
+    "id": 142,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～次第で",
+    "def": "解说：“名词+次第で”意为“（随名词而变化）与各种各样的状况想适应”。",
+    "examples": [
+      {
+        "jp": "計画次第で目標達成の度合いが変わってくる。",
+        "cn": "根据计划不同目标达成的程度也会变化。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0142_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0142_N2.mp3"
+  },
+  {
+    "id": 143,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～以来",
+    "def": "解说：“动词（て形）+以来”表示“某个事情之后一直…”。也用“表示过去时间的名词+以来”的形式。",
+    "examples": [
+      {
+        "jp": "留学して以来日本語が大きく上達した。",
+        "cn": "留学以来日语大幅提高了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0143_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0143_N2.mp3"
+  },
+  {
+    "id": 144,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～からこそ",
+    "def": "解说：“名词/二类形容词+だからこそ”“动词/一类形容词+からこそ”用于强调理由或原因，多用于好的事情。",
+    "examples": [
+      {
+        "jp": "安いからこそ多くの消費者が買ってくれる。",
+        "cn": "正因为便宜所以很多消费者购买。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0144_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0144_N2.mp3"
+  },
+  {
+    "id": 145,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に面する",
+    "def": "解说：“名词（场所）+に面する”意思是与名词表示的场所相对、面对面，或者面向该场所。",
+    "examples": [
+      {
+        "jp": "海に面した家は景色がいい。",
+        "cn": "面朝大海的房子风景很好。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0145_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0145_N2.mp3"
+  },
+  {
+    "id": 146,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～から～にかけて",
+    "def": "解说：表示时间或场所的范围，为大致范围，多用于比较大的单位。",
+    "examples": [
+      {
+        "jp": "今朝から夕方にかけて雨が降るだろう。",
+        "cn": "从今天早上到傍晚应该会下雨。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0146_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0146_N2.mp3"
+  },
+  {
+    "id": 147,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～を通じて",
+    "def": "解说：“时间名词+を通じて”表示某段时期，通常为相对集中的一段时间。",
+    "examples": [
+      {
+        "jp": "インターネットを通じて世界中の人とつながることができる。",
+        "cn": "通过网络可以与全世界的人联系。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0147_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0147_N2.mp3"
+  },
+  {
+    "id": 148,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ならでは（の）",
+    "def": "解说：“名词+ならでは”表示“除此以外体验不到、无法实现”的意思。用于好的、有价值的事物。",
+    "examples": [
+      {
+        "jp": "日本ならではのマナーがある。",
+        "cn": "日本有独特的礼仪规范。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0148_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0148_N2.mp3"
+  },
+  {
+    "id": 149,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～にわたる",
+    "def": "解说：直接接在表示期间或区间的词语后，表示数量之多。范围更大时可用“～から～にわたる”的形式。",
+    "examples": [
+      {
+        "jp": "三年にわたって研究を続けてきた成果を発表した。",
+        "cn": "发表了持续研究了三年来的成果。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0149_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0149_N2.mp3"
+  },
+  {
+    "id": 150,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～なんて～んだろう",
+    "def": "解说：“なんて”是“なんという”的口语说法。“なんて+一类形容词+んだろう”“なんて+二类形容词/名词+なんだろう”表示感叹程度之\n深。",
+    "examples": [
+      {
+        "jp": "なんてことをしてしまったんだろうと後悔している。",
+        "cn": "后悔自己做了什么这种事。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0150_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0150_N2.mp3"
+  },
+  {
+    "id": 151,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～がちだ",
+    "def": "解说：“动词去ます形+がち”构成二类形容词的形式，表示有某种倾向，一般不用于褒义。",
+    "examples": [
+      {
+        "jp": "休日はだらだらしがちな自分は改善したい。",
+        "cn": "休息日就想赖床的自己想要改进。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0151_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0151_N2.mp3"
+  },
+  {
+    "id": 152,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～こそ",
+    "def": "解说：“名词+こそ”表示在众多事物中，特别强调“こそ”前的内容，就是这个而不是其他。",
+    "examples": [
+      {
+        "jp": "健康こそが何よりも大切なものだ。",
+        "cn": "健康才是最重要的东西。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0152_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0152_N2.mp3"
+  },
+  {
+    "id": 153,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～以上（は）～",
+    "def": "解说：“动词简体形+以上（は）”表示认定某种事态为事实，并以此为理由。",
+    "examples": [
+      {
+        "jp": "契約以上は請求されないということだ。",
+        "cn": "也就是说费用不会超过合同约定的金额。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0153_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0153_N2.mp3"
+  },
+  {
+    "id": 154,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～わけだ",
+    "def": "解说：“わけだ”表示合乎逻辑的结果。经常以“～というわけだ”的形式使用。否定形式“わけではない”则是对依据某种情况推导出来的\n结果的否定。",
+    "examples": [
+      {
+        "jp": "雨降っているので出かけないわけだ。",
+        "cn": "因为下雨所以不出门是理所当然的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0154_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0154_N2.mp3"
+  },
+  {
+    "id": 155,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～といい，～といい",
+    "def": "解说：“名词+といい、名词+といい”表示从众多事物中选取两个最具代表性的事例加以叙述，语感在于强调所举事例。",
+    "examples": [
+      {
+        "jp": "インテリアといい照明といいセンスが良い家だ。",
+        "cn": "不管是内饰还是灯光品味都很高的房子。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0155_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0155_N2.mp3"
+  },
+  {
+    "id": 156,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～を超す",
+    "def": "解说：“～を超す”与“～を超える”意思相同，表示内容、数量等超过。“超す”多用于书面语",
+    "examples": [
+      {
+        "jp": "体重が百キロを超える人が増えている。",
+        "cn": "体重超过一百公斤的人增加了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0156_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0156_N2.mp3"
+  },
+  {
+    "id": 157,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～といったもの",
+    "def": "解说：用于从诸多事物中举例说明。",
+    "examples": [
+      {
+        "jp": "これがまさに私が望んでいた結果といったものだろう。",
+        "cn": "这就是我所期望的结果了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0157_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0157_N2.mp3"
+  },
+  {
+    "id": 158,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～はもちろん",
+    "def": "解说：“名词+はもちろん”表示“当然”“不用说”“自不待言”等意思。书面语用“～は無論（のこと）”的形式。",
+    "examples": [
+      {
+        "jp": "彼は英語はもちろん中国語も話せる。",
+        "cn": "他不仅会说英语还会说中文。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0158_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0158_N2.mp3"
+  },
+  {
+    "id": 159,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～きれない",
+    "def": "解说：“动词去ます形+きる”表示将动作、事件彻底完成，用于动作实现起来有困难或者比较重要时。否定形式“きれない”表示动作或者\n行为不能完成。",
+    "examples": [
+      {
+        "jp": "涙がこぼれきれないほど感動した映画だった。",
+        "cn": "被电影感动到眼泪止不住地流下来。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0159_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0159_N2.mp3"
+  },
+  {
+    "id": 160,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に応じた/～に応じて",
+    "def": "解说：使用“名词+に応じた+名词”“名词+に応じて+动词”的形式，表示因具体情况而异，是书面语。",
+    "examples": [
+      {
+        "jp": "地域の実情に応じた支援策が必要だ。",
+        "cn": "需要符合地区实际情况的支持措施。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0160_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0160_N2.mp3"
+  },
+  {
+    "id": 161,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～から見ると",
+    "def": "解说：前接名词，表示从某种立场上审视，考虑问题，有时还用“～から見れば”“～から見て”。",
+    "examples": [
+      {
+        "jp": "このデータから見ると、景気は回復傾向にある。",
+        "cn": "从这个数据来看，经济正在恢复。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0161_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0161_N2.mp3"
+  },
+  {
+    "id": 162,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に即した/～に即して",
+    "def": "解说：使用“名词+に即した+名词”“名词+にに即して+动词”，表示因具体情况而异，只接在表示事态、状态，以及诸如“法律”“計画”等\n作为判断，处理依据的名词后。",
+    "examples": [
+      {
+        "jp": "消費者のニーズに即した商品開発を行っている。",
+        "cn": "开展符合消费者需求的产品开发。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0162_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0162_N2.mp3"
+  },
+  {
+    "id": 163,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～もあれば～もある",
+    "def": "解说：表示从众多例子中仅举其中两例。",
+    "examples": [
+      {
+        "jp": "得意な人もあれば苦手な人もいるのが人間だ。",
+        "cn": "有的人擅长有的人不擅长这就是人。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0163_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0163_N2.mp3"
+  },
+  {
+    "id": 164,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～だけあって",
+    "def": "解说：“A だけあってB”意为“正是因为A，B 也是顺理成章的”。A 多为积极的评价。接续为“动词简体形/一类形容词简体形/名词+だけあ\nって”“二类形容词+なだけあって”。",
+    "examples": [
+      {
+        "jp": "ベテランだけあって経験豊富で仕事ができる。",
+        "cn": "毕竟是资深人士经验丰富能干了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0164_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0164_N2.mp3"
+  },
+  {
+    "id": 165,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ったら",
+    "def": "解说：“动词て形/名词+ったら”，表示特别提出，并以其为话题。多表示说话人轻微的责难态度，或把某行为作为话题提出来。",
+    "examples": [
+      {
+        "jp": "その映画ったら、本当に面白かった。",
+        "cn": "那部电影啊，真的很好看。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0165_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0165_N2.mp3"
+  },
+  {
+    "id": 166,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ざるをえない/～しかない",
+    "def": "解说：“动词去ない形+ざるをえない”，表示从常识或目前状况来判断，是别无选择的。“する”变为“せざるをえない”。多用作书面语。",
+    "examples": [
+      {
+        "jp": "断るしかない状況だった。",
+        "cn": "到了只能拒绝的地步。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0166_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0166_N2.mp3"
+  },
+  {
+    "id": 167,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～にもかかわらず",
+    "def": "解说：“A にもかかわらずB”与“A のにB”意思相同，为书面表达。表示按照常理来说，前项成立后项就不能成立，而事实却是尽管A 成立，\n可是B 也同时成立。",
+    "examples": [
+      {
+        "jp": "雨天にもかかわらずイベントは決行された。",
+        "cn": "尽管下雨活动依然举行了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0167_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0167_N2.mp3"
+  },
+  {
+    "id": 168,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～どころか",
+    "def": "解说：“动词基本形+どころか”“名词/形容词+どころか”表示举出成为话题的事件，后面强调比这个事件更难以想象或截然相反的内容。",
+    "examples": [
+      {
+        "jp": "彼の仕事ぶりはプロどころかアマチュア以下だ。",
+        "cn": "他的工作态度别说专业选手了业余都不如。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0168_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0168_N2.mp3"
+  },
+  {
+    "id": 169,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に（も）なりかねない",
+    "def": "解说：“名词+に（も）なりかねない”表示可能会发生不好的事情。多用于书面语。",
+    "examples": [
+      {
+        "jp": "あのままでは事故になりかねない。",
+        "cn": "那样下去的话可能会发生事故。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0169_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0169_N2.mp3"
+  },
+  {
+    "id": 170,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に合う",
+    "def": "解说：“名词+に合う”含有适合、性质相符的意思。",
+    "examples": [
+      {
+        "jp": "自分の性格に合う職業を見つけるのは簡単ではない。",
+        "cn": "找到适合自己的职业并不容易。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0170_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0170_N2.mp3"
+  },
+  {
+    "id": 171,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ことで",
+    "def": "解说：“动词简体形+こと”后续“で”可表示原因、理由、方法、手段等，而实际表示何种意思由具体语境决定。",
+    "examples": [
+      {
+        "jp": "口に出すことで気持ちが楽になることもある。",
+        "cn": "说出来心情有时也会轻松一些。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0171_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0171_N2.mp3"
+  },
+  {
+    "id": 172,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～なしに（は）/～なしで（は）/～なくして",
+    "def": "解说：“A+なしに（は）/なしで（は）/なくして+B”表示A 是实现B 的必不可少的条件。A 是表示动作的名词，B 是表示不可能或否定的表\n达方式。",
+    "examples": [
+      {
+        "jp": "家族なしには生きていけないのだ。",
+        "cn": "没有家人的话是活不下去的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0172_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0172_N2.mp3"
+  },
+  {
+    "id": 173,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～をもとにする",
+    "def": "解说：“名词+もとにする”表示进行某种行为时的判断依据或判断素材。文章中也常以“～をもとに”的形式出现。",
+    "examples": [
+      {
+        "jp": "データをもとにして分析を行った結果意外なことがわかった。",
+        "cn": "基于数据进行分析发现了意外的事情。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0173_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0173_N2.mp3"
+  },
+  {
+    "id": 174,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～まい",
+    "def": "解说：“动词基本形+まい”有两种用法，一种表示否定推测，与“ないだろうか”意思相同，另一种表示否定意志，与“しないつもりだ”\n意思相同。",
+    "examples": [
+      {
+        "jp": "そんな間違いは決して犯そうまいと思った。",
+        "cn": "心想绝不能犯那样的错误。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0174_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0174_N2.mp3"
+  },
+  {
+    "id": 175,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ずにはいられない",
+    "def": "解说：“动词去ない形+ずにはいられない”表示出于自己的欲望等内在因素而去那样做，或者自然而然地成为那样的情况，不表示必然义务。\n“する”变成“せ”+ずにはいられない。",
+    "examples": [
+      {
+        "jp": "母の愛に感動せずにはいられない。",
+        "cn": "被母亲的爱感动得不能自已。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0175_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0175_N2.mp3"
+  },
+  {
+    "id": 176,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に反して、～",
+    "def": "解说：意为与某事物相对或相反，常和“予想”“期待”等与想法、思考相关的名词搭配使用。",
+    "examples": [
+      {
+        "jp": "期待に反して結果はふるわなかった。",
+        "cn": "与预期相反结果不尽如人意。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0176_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0176_N2.mp3"
+  },
+  {
+    "id": 177,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～までもない",
+    "def": "解说：与“动词基本形+必要がない”意思相同，但更明确强调没有必要的理由。",
+    "examples": [
+      {
+        "jp": "そんな大げさなことをするまでもない。",
+        "cn": "没必要做那么夸张的事情。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0177_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0177_N2.mp3"
+  },
+  {
+    "id": 178,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に決まっている",
+    "def": "解说：“简体小句/名词/二类形容词+に決まっている”表示说话人根据经验或客观情况的判断，对于自己没有直接确认的事情下断言。",
+    "examples": [
+      {
+        "jp": "明日は晴れるに決まっている。",
+        "cn": "明天肯定是晴天。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0178_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0178_N2.mp3"
+  },
+  {
+    "id": 179,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～うえで",
+    "def": "解说：“A うえでB”有两种用法，一是前接动词基本形，表示“为了A，在此之前先做B”。二是前接动词“た形”，表示先做A，然后做B，\n有为某事做准备的意思。",
+    "examples": [
+      {
+        "jp": "契約書を結ぶうえで、注意すべき点がある。",
+        "cn": "在签订合同时，有需要注意的地方。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0179_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0179_N2.mp3"
+  },
+  {
+    "id": 180,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～とはいうものの",
+    "def": "解说：“简体小句+ものの”“二类形容词+なものの”表示转折关系，多用于书面语。“とはいうものの”还可做连词，独立于句首。",
+    "examples": [
+      {
+        "jp": "難しいとはいえ日本語も慣れれば大丈夫だ。",
+        "cn": "虽说不容易但也习惯了就没问题。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0180_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0180_N2.mp3"
+  },
+  {
+    "id": 181,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～にあたって",
+    "def": "解说：“A にあたってB”表示“在…之际”。前多接动词基本性和名词。",
+    "examples": [
+      {
+        "jp": "結婚式にあたって式場の手配をした。",
+        "cn": "为了婚礼安排了会场。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0181_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0181_N2.mp3"
+  },
+  {
+    "id": 182,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～が望ましい",
+    "def": "解说：“望ましい”意为“希望…”“最好…”，是正式的书面语，可用于委婉的命令。前多接“が”，使用“～が望ましい”的形式。",
+    "examples": [
+      {
+        "jp": "食事の後で歯を磨くことが望ましい。",
+        "cn": "饭后刷牙是 advisable的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0182_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0182_N2.mp3"
+  },
+  {
+    "id": 183,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に先立って",
+    "def": "解说：“A に先立ってB”意为在A 之前先进行B 动作，用于B 是为A 做准备或练习的场合，是很正式的表达。",
+    "examples": [
+      {
+        "jp": "祭典に先立って準備期間が必要だ。",
+        "cn": "祭典之前需要准备时间。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0183_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0183_N2.mp3"
+  },
+  {
+    "id": 184,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～をかける",
+    "def": "解说：“A をかける”表示做事情时要花费A，A 可以是表示时间、金钱、工夫等的名词。",
+    "examples": [
+      {
+        "jp": "彼は突然電話をかけてきた。",
+        "cn": "他突然打来了电话。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0184_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0184_N2.mp3"
+  },
+  {
+    "id": 185,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～にしたがって",
+    "def": "解说：“动词基本形/名词+にしたがって”表示随动作的或状况的发展而发生变化。",
+    "examples": [
+      {
+        "jp": "時間が経つにしたがって、痛みが和らいできた。",
+        "cn": "随着时间流逝，疼痛逐渐减轻了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0185_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0185_N2.mp3"
+  },
+  {
+    "id": 186,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～にすぎない",
+    "def": "解说：“动词简体形/名词+にすぎない”用于限定行为、事件、数量等，表示没什么大不了的。",
+    "examples": [
+      {
+        "jp": "それは単なる推測にすぎない。",
+        "cn": "那只不过是指测而已。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0186_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0186_N2.mp3"
+  },
+  {
+    "id": 187,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～にほかならない",
+    "def": "解说：前接名词意为“绝对是…”“除…以外难以考虑”，表示强烈的断定。",
+    "examples": [
+      {
+        "jp": "彼の成功は努力の結果にほかならない。",
+        "cn": "他的成功正是努力的结果。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0187_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0187_N2.mp3"
+  },
+  {
+    "id": 188,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～くせに",
+    "def": "解说：“A くせにB”表示不具备进行B 的必要条件，常常带有批评A 的语气。接续为“简体小句/名词の/二类形容词词な+くせに”。",
+    "examples": [
+      {
+        "jp": "くせに謝らない態度が気に入らない。",
+        "cn": "明明这样态度却不道歉让人看不惯。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0188_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0188_N2.mp3"
+  },
+  {
+    "id": 189,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～どころではない",
+    "def": "解说：前接动词或名词，表示强烈否定或没有空余做某事，接形容词时表示强烈否定。",
+    "examples": [
+      {
+        "jp": "今は遊んでいるどころではない。",
+        "cn": "现在不是玩的时候。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0189_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0189_N2.mp3"
+  },
+  {
+    "id": 190,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～て仕方がない",
+    "def": "解说：表示感情、感觉自然产生、无法控制。口语中也用“～てしょうがない”。",
+    "examples": [
+      {
+        "jp": "子供のことが心配で仕方がない。",
+        "cn": "担心孩子担心得不得了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0190_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0190_N2.mp3"
+  },
+  {
+    "id": 191,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～なりに",
+    "def": "解说：“名词（表示人的名词）+なりに”意为“站在～的立场上”。常用“～は（も）～なりに”的表达方式。",
+    "examples": [
+      {
+        "jp": "自分なりに一生懸命やっている。",
+        "cn": "以自己认为合适的方式在拼命努力。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0191_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0191_N2.mp3"
+  },
+  {
+    "id": 192,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～おそれがある",
+    "def": "解说：“动词基本形/名词の+おそれがある”表示不希望发生的事、不好的事有可能出现，是一种客观推测。",
+    "examples": [
+      {
+        "jp": "この場所に事故が発生するおそれがある。",
+        "cn": "这个地方可能有事故发生。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0192_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0192_N2.mp3"
+  },
+  {
+    "id": 193,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～かたわら",
+    "def": "解说：用“A かたわらB”的形式表示A 和B 同时进行。A 是职业或本职等主要活动或行为，B 是次要行为。",
+    "examples": [
+      {
+        "jp": "仕事のかたわら趣味の photography を楽しんでいる。",
+        "cn": "在工作之余享受着摄影的爱好。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0193_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0193_N2.mp3"
+  },
+  {
+    "id": 194,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～をもって",
+    "def": "解说：“时间名词+をもって”一般表示成为分水岭的时间，常用于表示某种状态结束的时间。",
+    "examples": [
+      {
+        "jp": "今回をもって閉店することになりました。",
+        "cn": "这次之后就要闭店了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0194_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0194_N2.mp3"
+  },
+  {
+    "id": 195,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に際して",
+    "def": "解说：“动作性名词（三类动词的汉字部分）+に際して”用于表示某事的起始时刻或进行过程中的某时刻，为书面语。",
+    "examples": [
+      {
+        "jp": "新学期に際して新たな目標を立てた。",
+        "cn": "在新学期开始之际设定了新的目标。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0195_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0195_N2.mp3"
+  },
+  {
+    "id": 196,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ところがある",
+    "def": "解说：多用于描述人的性格、为人等，而且大多时候用于负面描述。表示其他部分没有问题，但后句这一部分不好。\n高级篇（276~420）",
+    "examples": [
+      {
+        "jp": "彼はそのような性格のところがある。",
+        "cn": "他也有那样的性格特点。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0196_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0196_N2.mp3"
+  },
+  {
+    "id": 197,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に限らず",
+    "def": "解说：“不限于，不仅”的意思。前接名词，主要用于书面语。",
+    "examples": [
+      {
+        "jp": "大人に限らず子供も楽しめる娯楽だ。",
+        "cn": "不仅是大人小孩也能享受的娱乐。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0197_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0197_N2.mp3"
+  },
+  {
+    "id": 198,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "もはや",
+    "def": "解说：“已经”的意思。副词，是“もう”的书面语，常用于事物发生很大变化的上下文中。",
+    "examples": [
+      {
+        "jp": "もはや彼に期待することはできない。",
+        "cn": "已经不能再对他抱有期待了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0198_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0198_N2.mp3"
+  },
+  {
+    "id": 199,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～といってもいい",
+    "def": "解说：用于阐述近乎言过其实的见解。“可以说”的意思。",
+    "examples": [
+      {
+        "jp": "この料理は世界一といってもいい。",
+        "cn": "这道菜说是世界第一也不为过。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0199_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0199_N2.mp3"
+  },
+  {
+    "id": 200,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "“見える”和“見られる”",
+    "def": "解说：“見える”之用肉眼直接能够确认的事物，是“能看到”“看得见”的意思。“見られる”除了表示满足条件才能看见的含义外，还有表\n示自然现象的用法。",
+    "examples": [
+      {
+        "jp": "山の上に建物が見える。この建物は遠くから見られる。",
+        "cn": "山上可以看到建筑物。这座建筑物从远处就能看到。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0200_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0200_N2.mp3"
+  },
+  {
+    "id": 201,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "一旦",
+    "def": "解说：“暂且”的意思。表示①暂时中断此前进行的事，待做完其他事后，在回过头来继续做。②表示此前一直持续的状态暂时停止，过了一\n段时间后有重新开始。",
+    "examples": [
+      {
+        "jp": "一旦決定したら変更はできないルールだ。",
+        "cn": "一旦决定就不能更改的规则。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0201_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0201_N2.mp3"
+  },
+  {
+    "id": 202,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～も～ば、～も～",
+    "def": "解说：相当于汉语的“又……又……”“也……也……”。可替换为“～も～し、～も～”",
+    "examples": [
+      {
+        "jp": "彼も歌も歌えば、ダンスも踊る。",
+        "cn": "他既会唱歌又会跳舞。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0202_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0202_N2.mp3"
+  },
+  {
+    "id": 203,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "せめて",
+    "def": "解说：在自己希望的事情难以实现时，用以提出最底线的条件。副词，句尾多用表达愿望要求、请求的表达。相当于汉语的“至少”的意思。",
+    "examples": [
+      {
+        "jp": "せめて最後くらいは笑顔で見送ってほしい。",
+        "cn": "至少最后希望笑着目送我。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0203_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0203_N2.mp3"
+  },
+  {
+    "id": 204,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～たところ",
+    "def": "解说：表示以某件事的发生为契机，或某件事发生的同时又发生了另外一件事。前接动词的“た”形，后句也多用过去式。可译为“在……\n之后”。",
+    "examples": [
+      {
+        "jp": "彼に会ったところで何にもならないかもしれない。",
+        "cn": "见了他也可能什么都解决不了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0204_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0204_N2.mp3"
+  },
+  {
+    "id": 205,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "にしてみたら",
+    "def": "解说：表示“按照该人的想法或站在其角度的意思”。后续成分为该人的感受或想法。可译为“在……看来”。",
+    "examples": [
+      {
+        "jp": "外国人にしてみたら、日本語の敬語は難しい。",
+        "cn": "对外国人来说，日语敬语很难。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0205_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0205_N2.mp3"
+  },
+  {
+    "id": 206,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "ということは",
+    "def": "解说：用于以对方的话或某种信息为基础，经过自己思考引出推断。可译为“也就是说”。",
+    "examples": [
+      {
+        "jp": "明日は休みだ。ということは、旅行に行ける。",
+        "cn": "明天休息。也就是说，可以去旅行。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0206_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0206_N2.mp3"
+  },
+  {
+    "id": 207,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～つもりで",
+    "def": "解说：①接在动词基本型及“ない”形后，表示打算做某事的意图。②接在动词“た”形“～ている”形及表状态动词基本型之后，表示自\n己的想法。",
+    "examples": [
+      {
+        "jp": "大丈夫だと思うつもりで挑戦してみよう。",
+        "cn": "抱着没问题的想法去挑战试试。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0207_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0207_N2.mp3"
+  },
+  {
+    "id": 208,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ていく/～てくる",
+    "def": "解说：接在表移动的动词“て”形之后，表示空间移动的方向。表示“……去……来”。",
+    "examples": [
+      {
+        "jp": "昔に比べたら今の科技は進化していく一方だ。",
+        "cn": "和以前相比现在的科技在不断进化。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0208_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0208_N2.mp3"
+  },
+  {
+    "id": 209,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～だの、～だの",
+    "def": "解说：常用于“名词1＋だの＋名词2＋だの”“小句1（简体形式）＋だの＋小句2（简体形式）＋だの”两个句型，表示列举。可译为“……\n啦……啦”。",
+    "examples": [
+      {
+        "jp": "彼女は料理だの掃除だの、いつも文句ばかり言う。",
+        "cn": "她总是抱怨做饭啦打扫啦之类的事。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0209_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0209_N2.mp3"
+  },
+  {
+    "id": 210,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "“傾向にある”和“傾向がある",
+    "def": "解说：表示“事态向某一方倾斜”的意思。前者有变化、发展的意思，而后者倾向于陈述状态。",
+    "examples": [
+      {
+        "jp": "日本の出生率は低下する傾向にある。",
+        "cn": "日本的出生率呈下降趋势。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0210_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0210_N2.mp3"
+  },
+  {
+    "id": 211,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～には当たらない",
+    "def": "解说：表示“与……不相当”，多用“名词/一类动词/二类动词的基本型には当たらない”",
+    "examples": [
+      {
+        "jp": "その提案には当たらないと思う。",
+        "cn": "我觉得那个提议不合适。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0211_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0211_N2.mp3"
+  },
+  {
+    "id": 212,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～からなる",
+    "def": "解说：多用于书面语，表示“有……构成”的意思。",
+    "examples": [
+      {
+        "jp": "この大会には世界各国から五千人が集まっている。",
+        "cn": "这个大会汇集了来自世界各国的五千人。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0212_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0212_N2.mp3"
+  },
+  {
+    "id": 213,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～とみられる",
+    "def": "解说：“动词（简体形式）/名词＋とみられる”，表示以观察到的事情、事实为基础，由此进行推测。可译为“有可能、有望”。",
+    "examples": [
+      {
+        "jp": "データを見る限り今後さらに増加するとみられる。",
+        "cn": "从数据来看预计今后还会进一步增加。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0213_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0213_N2.mp3"
+  },
+  {
+    "id": 214,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～に見る/～に見られる",
+    "def": "解说：用“名1＋に＋名2＋を見る”表示“名2 的特征表现在名1”的意思，这里的“に”与表示场所的“に”用法相同。表示“可看出”\n的意思。",
+    "examples": [
+      {
+        "jp": "過去に見る現象が繰り返される可能性がある。",
+        "cn": "过去看到的现象有可能重演。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0214_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0214_N2.mp3"
+  },
+  {
+    "id": 215,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～は～に限られる",
+    "def": "解说：常用“名1＋は＋名2＋に限られる”，“名1 所做的事限于名2”的意思。",
+    "examples": [
+      {
+        "jp": "このサービスは会員に限られる。",
+        "cn": "这项服务仅限会员使用。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0215_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0215_N2.mp3"
+  },
+  {
+    "id": 216,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～というより（は）、～ということだ",
+    "def": "解说：“小句1（简体形式）＋というより（は）、小句2（简体形式）＋ということだ”表示“对小句1 的轻微否定，与小句1 相比小句2 的\n状态更强。”“与其说……不如说……”。的意思。",
+    "examples": [
+      {
+        "jp": "彼は優しいというより、本当は寂しがり屋だということだ。",
+        "cn": "与其说他温柔，不如说他其实是个怕寂寞的人。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0216_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0216_N2.mp3"
+  },
+  {
+    "id": 217,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～ことのないように",
+    "def": "解说：“不要那样”的意思，常用“动词基本型＋ことのないように”的形式。",
+    "examples": [
+      {
+        "jp": "二度と同じ失敗をしないように注意しよう。",
+        "cn": "注意不要再犯同样的错误了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0217_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0217_N2.mp3"
+  },
+  {
+    "id": 218,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～たいものだ",
+    "def": "解说：表达说话者的愿望，类似表达有“～てほしいものだ”。“想”的意思。",
+    "examples": [
+      {
+        "jp": "久しぶりに父と話をしたいものだ。",
+        "cn": "真想久违地和爸爸聊聊天。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0218_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0218_N2.mp3"
+  },
+  {
+    "id": 219,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "“あの”和“その”",
+    "def": "解说：①信息共享时用“ア”\n②信息不明确时用“ソ”",
+    "examples": [
+      {
+        "jp": "あの本は面白かった。その本はどこで買ったの？",
+        "cn": "那本书很有趣。那本书是在哪里买的？"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0219_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0219_N2.mp3"
+  },
+  {
+    "id": 220,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "敬语表达方式",
+    "def": "①动词以外的敬语表达方式。在对方持有物品或动作的名词、形容词前加“お”。名词二类形容词词干及汉字词前加“ご”。\n②“お＋动词ます形去掉‘ます’的形式＋になる”敬语表达形式。“ご＋サ变动词词干＋になる”的敬语表达形式。\n③与被动同形的“～れる（一类动词）”“～られる（二类动词）”“サ变动词”的尊他语表达方式。\n④表达尊敬意义的特殊动词。如“召し上がる”“いらっしゃる”等。\n⑤“お＋动词ます形去掉‘ます’的形式＋ください”敬语表达形式。“ご＋サ变动词词干＋ください”的敬语表达形式。\n⑥“动词て形＋いただく”“お＋动词ます形去掉‘ます’的形式＋いただく”敬语表达形式。“ご＋サ变动词词干＋いただく”的敬语表达\n形式。",
+    "examples": [
+      {
+        "jp": "社長がおっしゃるには、来月新しいプロジェクトが始まるそうです。",
+        "cn": "据社长说，下个月要开始一个新项目。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0220_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0220_N2.mp3"
+  },
+  {
+    "id": 221,
+    "level": "N2",
+    "lv_label": "N2",
+    "title": "～わりに（は）",
+    "def": "解说：表示以它前面所给出的条件，实际所达到的程度低于或高于人们的推论。常用“名词＋の＋わりに”“二类形容词＋な＋わりに”“动\n词/一类形容词（简体形式）＋わりに”的句型。表示“虽然”的意～かねる\n解说：表示“即使想这么做也不能”的意思。接续为“动词ます形去掉ます＋かねる”，语气比较委婉、郑重。",
+    "examples": [
+      {
+        "jp": "思ったより簡単にできて驚いたわりには満足できなかった。",
+        "cn": "以为会比想象中简单没想到做完还不满足。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0221_N2.mp3"
+    ],
+    "audioFile": "grammar_audio/0221_N2.mp3"
+  },
+  {
+    "id": 222,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～とは",
+    "def": "116. ～とは\n解说：①是“～というのは”的省略形式，用于提出某个名称，并就其进行说明或询问。\n②还表示下定义，以“～とは～のことです”的形式。\n117～は～の１つです。\n解说：“A はB の１つです”表示A 属于B 范围当中的一种。",
+    "examples": [
+      {
+        "jp": "日本語とは、漢字とひらがな、カタカナを組み合わせた独特の言語です。",
+        "cn": "日语是一种结合了汉字、平假名和片假名的独特语言。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0222_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0222_N3.mp3"
+  },
+  {
+    "id": 223,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～ぶり",
+    "def": "118. ～ぶり\n解说：前接表示时间段的名词，是一种含有感叹语气的表达方式，表示离再次发生同样事情的时间较长，让人觉得已经获取那么长的时间。",
+    "examples": [
+      {
+        "jp": "三年ぶりに日本を訪れたとき、東京は以前よりも変わっていた。",
+        "cn": "时隔三年再次访问日本时，东京比起之前变化很大。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0223_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0223_N3.mp3"
+  },
+  {
+    "id": 224,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～ものです",
+    "def": "119. ～ものです\n解说：“简体小句+ものです”有表示说话人感叹的用法，表示对事物的性质或变化很吃惊。或者与“よく”一起使用，表示对平常不会发生\n的事情的惊讶。",
+    "examples": [
+      {
+        "jp": "学生の頃は毎日勉強するものです。大人になってから後悔しないように。",
+        "cn": "学生时代每天学习是理所当然的。以免长大后后悔。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0224_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0224_N3.mp3"
+  },
+  {
+    "id": 225,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～よりも",
+    "def": "120. ～よりも\n解说：表示比较，和“より”意思相同，加助词“も”语气更强烈。",
+    "examples": [
+      {
+        "jp": "ラーメンよりも寿司の方が好きです。",
+        "cn": "比起拉面更喜欢寿司。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0225_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0225_N3.mp3"
+  },
+  {
+    "id": 226,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "お辞儀をし、～",
+    "def": "121. お辞儀をし、～\n解说：口语中讲述事件发生的顺序时，常用“～て、～”的形式，书面语中一般用动词“ます形”去掉“ます”的形式连接。",
+    "examples": [
+      {
+        "jp": "店員にお辞儀をし、商品を選んでレジに並んだ。",
+        "cn": "向店员鞠躬致意后挑选商品并在收银台排队。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0226_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0226_N3.mp3"
+  },
+  {
+    "id": 227,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～ほうがいいでしょう。",
+    "def": "122. ～ほうがいいでしょう。\n解说：“动た形＋ほうがいい”表示向对方提出某种建议，不这样做的话会导致不好的结果。句尾加“でしょう”语气更委婉柔和。",
+    "examples": [
+      {
+        "jp": "風邪を引いたなら、早く寝たほうがいいでしょう。",
+        "cn": "如果感冒了，还是早点睡比较好吧。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0227_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0227_N3.mp3"
+  },
+  {
+    "id": 228,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "いくら～ても～",
+    "def": "123. いくら～ても～\n解说：“いくらA てもB”意为“无论如何努力做A，但即使那样还是B”。",
+    "examples": [
+      {
+        "jp": "いくら雨が降っても运动会は中止になりません。",
+        "cn": "即使下雨运动会也不会取消。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0228_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0228_N3.mp3"
+  },
+  {
+    "id": 229,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～ては/～では",
+    "def": "124. ～ては/～では\n解说：“A てはB”表示出现不良情况A，就会出现B 的情况或状态，B 的内容多为消极评价。",
+    "examples": [
+      {
+        "jp": "ここでタバコを吸ってはいけません。規則で禁止されています。",
+        "cn": "在这里吸烟是不可以的。按规定是禁止的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0229_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0229_N3.mp3"
+  },
+  {
+    "id": 230,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～以上に",
+    "def": "125. ～以上に\n解说：“动（基本形/た形）/名＋以上に”有比较的意思，表示超出了作为基准的量或范围。是比较正式的书面表达。",
+    "examples": [
+      {
+        "jp": "この問題は思った以上に難しいものだ。",
+        "cn": "这个问题比预想的更难。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0230_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0230_N3.mp3"
+  },
+  {
+    "id": 231,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～を含めて",
+    "def": "126. ～を含めて\n解说：“～を含めて＋｢数量词｣”表示“包括～在内＋｢数量词｣”。需注意的是，如果说“わたしを含めて4 名”则全部人数为4 名；如果说“わ\nたしほか4 名”则合计人数为5 名。",
+    "examples": [
+      {
+        "jp": "旅行には傘を含めていくつかの持ち物が必要です。",
+        "cn": "旅行需要带伞等几样物品。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0231_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0231_N3.mp3"
+  },
+  {
+    "id": 232,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～にとって、～",
+    "def": "127. ～にとって、～\n解说：接在表示人、组织或国家的名词后，表示“从～立场来看，～”的意思。",
+    "examples": [
+      {
+        "jp": "子供にとって両親はとても大切な存在です。",
+        "cn": "对小孩来说父母是非常重要的存在。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0232_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0232_N3.mp3"
+  },
+  {
+    "id": 233,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "場合",
+    "def": "128. 場合\n解说：以“名＋の場合”“二类形容词＋な場合”“小句（简体形式）＋場合”的形式接在小句最后，表示状况、情况或事态等意义，有连接\n前后句子内容的功能。\n129．～わけにはいきません\n解说：“动词（基本形/ない形）＋わけにはいきません”表示依据社会常识或经验等来看是不可能的事情，并不表示没有能力做这件事。",
+    "examples": [
+      {
+        "jp": "彼の失敗は場合によっては大きな問題になる可能性があります。",
+        "cn": "他的失败视情况可能会变成大问题。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0233_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0233_N3.mp3"
+  },
+  {
+    "id": 234,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～といわれています",
+    "def": "130. ～といわれています\n解说：“小句（简体形式）+といわれています/と考えられています”，表示普遍认为的看法，评价。“大家都认为”“据说”等。",
+    "examples": [
+      {
+        "jp": "野菜は毎日食べたほうがいいといわれています。",
+        "cn": "据说每天吃蔬菜比较好。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0234_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0234_N3.mp3"
+  },
+  {
+    "id": 235,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "一方で",
+    "def": "131. 一方で\n解说：用于句首，表明所述内容与前述内容是对立或对比关系。",
+    "examples": [
+      {
+        "jp": "都会は発展している一方で、地方の過疎化が進んでいる。",
+        "cn": "城市在发展同时地方人口稀少化也在进展。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0235_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0235_N3.mp3"
+  },
+  {
+    "id": 236,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～ところ",
+    "def": "132. ～ところ\n解说：意为“在那种情况下”，表示给对方添麻烦或向对方提出勉为其难的请求时对对方状况的体谅。还可以用“ところを”。",
+    "examples": [
+      {
+        "jp": "出かけるところなので、また後で電話します。",
+        "cn": "正要出门，稍后再打电话给你。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0236_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0236_N3.mp3"
+  },
+  {
+    "id": 237,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～といえば",
+    "def": "133. ～といえば\n解说：“名词＋といえば”用于提出话题，进而叙述由此而联想到的事情或对该话题进行说明。",
+    "examples": [
+      {
+        "jp": "富士山といえば日本で一番高い山ですね。",
+        "cn": "说到富士山就是日本最高的山呢。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0237_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0237_N3.mp3"
+  },
+  {
+    "id": 238,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～てきます",
+    "def": "134. ～てきます\n解说：“动词て形＋きます”表示某种变化或动作不断发展或处于某种状态。也可使用“动词て形＋きています/きました”的形式表示从过\n去一直持续到现在。",
+    "examples": [
+      {
+        "jp": "日本へ行ってきます。戻ったら報告します。",
+        "cn": "我去日本了。回来后我会汇报。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0238_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0238_N3.mp3"
+  },
+  {
+    "id": 239,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～（の）ではないか",
+    "def": "135. ～（の）ではないか\n解说：表示说话人不完全肯定的语气，用于以个人看法的方式提出建议。接续为“动词/一类形容词/二类形容词＋のではないか”“名词＋で\nはないか”。",
+    "examples": [
+      {
+        "jp": "こんな優秀な人なんだから、不合格なんてことはないのではないか。",
+        "cn": "这么优秀的人怎么可能不及格呢？"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0239_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0239_N3.mp3"
+  },
+  {
+    "id": 240,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "このように",
+    "def": "136. このように\n解说：常用作连词连接前后句子，用于指示前述内容，意为“如前文所述”。",
+    "examples": [
+      {
+        "jp": "このような状況下では、冷静な判断が求められます。",
+        "cn": "在这种状况下需要冷静的判断。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0240_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0240_N3.mp3"
+  },
+  {
+    "id": 241,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～をきっかけにして",
+    "def": "137. ～をきっかけにして\n解说：“きっかけ”是指引起事情发生的事或机会。使用“～を＋特定名词＋にして”的形式，表示方式，类似还有“～を頼りにして（借助～）”，\n“して”有时可省略。",
+    "examples": [
+      {
+        "jp": "留学をきっかけにして日本語の勉強を始めました。",
+        "cn": "以留学为契机开始学习日语。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0241_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0241_N3.mp3"
+  },
+  {
+    "id": 242,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～に受ける",
+    "def": "138. ～に受ける\n解说：“表示人的名词+に受ける”，表示“该人”对此很中意、评价好、喜欢等意思。",
+    "examples": [
+      {
+        "jp": "彼はその冗談に大笑いした。",
+        "cn": "他听了那个笑话大笑起来。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0242_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0242_N3.mp3"
+  },
+  {
+    "id": 243,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～って",
+    "def": "139. ～って\n解说：是“～と/とは/という人は”等在会话中的缩略形式。常用于提出对方说过的词语，或者只知道名称但不知道意思等情形。",
+    "examples": [
+      {
+        "jp": "この料理は味がすごく美味しいって聞くんだけど、本当ですか。",
+        "cn": "听说这道菜非常好吃是真的吗。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0243_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0243_N3.mp3"
+  },
+  {
+    "id": 244,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～のは間違いない",
+    "def": "140. ～のは間違いない\n解说：表示说话人持有某种依据，做出确信不疑的判断。“の”可以用“こと”替代。",
+    "examples": [
+      {
+        "jp": "彼は絶対に成功するのは間違いないでしょう。",
+        "cn": "他一定会成功的毫无疑问吧。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0244_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0244_N3.mp3"
+  },
+  {
+    "id": 245,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～に基づいた～",
+    "def": "141. ～に基づいた～\n解说：表示依据某种判断或消息来源实施某种行为时使用“～に基づいた＋名词”“～に基づいて＋谓语”“～に基づく＋名词”等表达方式。",
+    "examples": [
+      {
+        "jp": "この法律は憲法に基づいたものだ。",
+        "cn": "这部法律是基于宪法制定的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0245_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0245_N3.mp3"
+  },
+  {
+    "id": 246,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～を中心とした～",
+    "def": "142. ～を中心とした～\n解说：表示举出主要要素或中心要素、代表性事例的表达方式，与“～を中心とする～”意思相同",
+    "examples": [
+      {
+        "jp": "中心駅を中心に商業施設が集まっている地域がある。",
+        "cn": "在中心车站周围聚集了商业设施的地区。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0246_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0246_N3.mp3"
+  },
+  {
+    "id": 247,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～による/～によって",
+    "def": "143. ～による/～によって\n解说：“名词＋による/によって”表示“不同情况”，后续多接“違う（不同、有差别）”“変わる（变化、不同等）”等表达方式。",
+    "examples": [
+      {
+        "jp": "大雨による交通麻痺で多くの人々が帰宅できない状態になった。",
+        "cn": "由于大雨导致交通瘫痪许多人无法回家。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0247_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0247_N3.mp3"
+  },
+  {
+    "id": 248,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～といっても",
+    "def": "144. ～といっても\n解说：“名词/简体小句+といっても”表示转折关系，意为虽然大体上能够那样认定，但其性质不一样。",
+    "examples": [
+      {
+        "jp": "技術革新といっても結局は人間の手作業が必要だ。",
+        "cn": "所谓技术革新最终还是需要人工操作。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0248_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0248_N3.mp3"
+  },
+  {
+    "id": 249,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～をしている",
+    "def": "145. ～をしている\n解说：“～+名词+をしている”是表示状态的表达方式。名词部分可用“形”“色”等词，“～”的部分使用表示颜色或形状的形容词或“名词\n+の”的形式。",
+    "examples": [
+      {
+        "jp": "先生が授業をしているので、静かにしてください。",
+        "cn": "老师正在上课所以请安静。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0249_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0249_N3.mp3"
+  },
+  {
+    "id": 250,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～のうえで（の）",
+    "def": "146. ～のうえで（の）\n解说：用“名词+のうえで”的形式表示范围、状况，名词多为“付き合い（交往）/仕事/生活”等日常生活用语。",
+    "examples": [
+      {
+        "jp": "旅行のうえで注意すべきことを教えてください。",
+        "cn": "请告诉我在旅行时需要注意的事项。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0250_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0250_N3.mp3"
+  },
+  {
+    "id": 251,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～さえ～ば",
+    "def": "147. ～さえ～ば\n解说：“さえ”用于“～ば”等表示条件的小句中，表示后项成立的最低条件。",
+    "examples": [
+      {
+        "jp": "時間さえあれば誰でもこの仕事はできます。",
+        "cn": "只要有时间任何人都能做这项工作。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0251_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0251_N3.mp3"
+  },
+  {
+    "id": 252,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "などという",
+    "def": "148. などという\n解说：举出具有代表性的两个以上的事例，暗示还有其他多个事例时使用的表达方式。",
+    "examples": [
+      {
+        "jp": "彼があのことを言ったなどということはあり得ない話だ。",
+        "cn": "他说那样的话这种事是不可能的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0252_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0252_N3.mp3"
+  },
+  {
+    "id": 253,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～ごとに",
+    "def": "149. ～ごとに\n解说：表示事物有规则地反复时的间隔，前接动词基本型时，大多可以替换为“たびに”。",
+    "examples": [
+      {
+        "jp": "駅ごとに停車時間が違うのをご存知ですか。",
+        "cn": "你知道每个站停车时间都不同吗？"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0253_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0253_N3.mp3"
+  },
+  {
+    "id": 254,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～だけではすまない/だけですむ",
+    "def": "150. ～だけではすまない/だけですむ\n解说：“简体小句+だけだ”表示影响或意义不大，后续“すまない”表示影响或意义不可能在某种水平以下，情况严重，通常用于不好的事\n情。后续“すむ”则刚好相反，表示影响轻微。",
+    "examples": [
+      {
+        "jp": "この問題は報告だけではすまない。",
+        "cn": "这个问题不是报告一下就能解决的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0254_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0254_N3.mp3"
+  },
+  {
+    "id": 255,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～代わりに～/～代わって/～に代わる～",
+    "def": "151. ～代わりに～/～代わって/～に代わる～\n解说：“代わり”是“代わる”的名词形式。前面都是接续名词。表示应由某人或物做的事改由其他代替来做。“代替，替…”。",
+    "examples": [
+      {
+        "jp": "母の代わりに兄が出席することになった。",
+        "cn": "代替母亲哥哥决定出席。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0255_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0255_N3.mp3"
+  },
+  {
+    "id": 256,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～末",
+    "def": "152. ～末\n解说：“名＋の末”“动词（た形）＋末”表示在经历某个过程之后，最终取得某种结果或成功。",
+    "examples": [
+      {
+        "jp": "長い検討の末に最終決定を下すことができた。",
+        "cn": "经过长时间的讨论最终做出了决定。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0256_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0256_N3.mp3"
+  },
+  {
+    "id": 257,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～にて",
+    "def": "153. ～にて\n解说：“～にて”与助词“で”意思相同，是比较郑重的说法，主要用于书面语。",
+    "examples": [
+      {
+        "jp": "東京にて開催された国際会議には多数の国々から参加者が集まった。",
+        "cn": "在东京举办的国际会议上聚集了来自许多国家的参与者。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0257_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0257_N3.mp3"
+  },
+  {
+    "id": 258,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "拟声词后续“する”",
+    "def": "154. 拟声词后续“する”\n解说：日语中的拟声词非常多，后续“する”可以构成表现心理活动或事物与状态的动词。有两种表现方式：一是描写从外部看到的样子、\n形态。如“ふわふわする（轻飘飘、软绵绵）”\n“にこにこする（笑眯眯）”等。二是描写从外部看不到的心理活动或心理状态，如“いらいらする”“ぼんやりする”等。",
+    "examples": [
+      {
+        "jp": "子供がころころと笑っている。",
+        "cn": "孩子咯咯地笑着。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0258_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0258_N3.mp3"
+  },
+  {
+    "id": 259,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～かと思ったら",
+    "def": "155. ～かと思ったら\n解说：“かと思ったら”常与各种疑问词一起使用，后句使用过去形式“～た”，表示意外发现或察觉到某事。",
+    "examples": [
+      {
+        "jp": "電話をかけたかと思ったら相手がすでに切り捨ててしまった。",
+        "cn": "刚打完电话对方就挂断了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0259_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0259_N3.mp3"
+  },
+  {
+    "id": 260,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～のだろうか",
+    "def": "156. ～のだろうか\n解说：用于描述说话人感到疑惑的心情，与“～だろうか”表示单纯的疑问相比，“～のだろうか”是基于信息或某种状况得出的疑问。",
+    "examples": [
+      {
+        "jp": "彼は本当に変わるのだろうか。",
+        "cn": "他真的会改变吗？"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0260_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0260_N3.mp3"
+  },
+  {
+    "id": 261,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～なんて",
+    "def": "157. ～なんて\n解说：“小句（基本形/简体形式）或二类形容词/名词+なんて”后续“すごい”“羨ましい”\n等表示评价的词语，用于评价对象，表达说话人感到出乎意料、不同寻常的心情。",
+    "examples": [
+      {
+        "jp": "あんな高いレストラン、行けないなんて悲しい。",
+        "cn": "那么贵的餐厅去不了，真让人难过。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0261_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0261_N3.mp3"
+  },
+  {
+    "id": 262,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～くらい/ぐらい",
+    "def": "158. ～くらい/ぐらい\n解说：“名词+くらい/ぐらい”有表示概数和强调程度的用法，还有表示最低限度的用法，此时一般用“～くらい”。",
+    "examples": [
+      {
+        "jp": "二時間くらいで着くと思うんですが、どれくらいかかるんですか。",
+        "cn": "我觉得两个小时左右能到但要多久呢。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0262_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0262_N3.mp3"
+  },
+  {
+    "id": 263,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～による/～によって",
+    "def": "159. ～による/～によって\n解说：“名词+による/によって”可表示动作主体，情况差异，此外还有表示方法或手段的用法。",
+    "examples": [
+      {
+        "jp": "彼の発表によると、新しいプロジェクトが始まるそうです。",
+        "cn": "根据他的发表听说新的项目要开始了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0263_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0263_N3.mp3"
+  },
+  {
+    "id": 264,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "“結構です”的两种含义",
+    "def": "160. “結構です”的两种含义\n解说：一是表示肯定意义。另一种是表示拒绝别人的邀请或劝告，因为容易混淆，前面常加上“はい”“いいえ”或副词“もう”，使意思更\n明确。",
+    "examples": [
+      {
+        "jp": "A: このお茶、いかがですか。B: 結構です。（受ける）\nA: このケーキ、結構です。（断る）",
+        "cn": "A：这茶怎么样？B：好的。（接受）\nA：这个蛋糕呢？B：不用了，挺好的。（拒绝）"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0264_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0264_N3.mp3"
+  },
+  {
+    "id": 265,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～見込みです",
+    "def": "161. ～見込みです\n解说：表示“很可能”“有希望”等意思，客观陈述未来变成某种状态的可能性非常高。前接简体小句，接名词时加“の”，接动词时用动词\n的现在将来形式。",
+    "examples": [
+      {
+        "jp": "来月から給料が増える見込みです。",
+        "cn": "从下个月起有加薪的预期。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0265_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0265_N3.mp3"
+  },
+  {
+    "id": 266,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～わけではない",
+    "def": "162. ～わけではない\n解说：前接简体小句表示对依据某种情况附带推测出来的情况的否定。接二类形容词和名词时，形式分别为“二类形容词+なわけではない”\n和“名词+である（であった）+なわけではない”。另外还有“～というわけではない”的形式。",
+    "examples": [
+      {
+        "jp": "全部やったわけではないけど、かなり進めたつもりだ。",
+        "cn": "虽然不是全做了但感觉推进了不少。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0266_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0266_N3.mp3"
+  },
+  {
+    "id": 267,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～関する",
+    "def": "163. ～関する\n解说：“名词+に関して”表示“关于”“与…相关连”等意思。后续名词时用“～に関する＋名词”的形式。比“～について”更为郑重一些。",
+    "examples": [
+      {
+        "jp": "環境に関する情報をインターネットで調べた。",
+        "cn": "在网上查找了关于环境的信息。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0267_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0267_N3.mp3"
+  },
+  {
+    "id": 268,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～だけで（は）なく～も",
+    "def": "164. ～だけで（は）なく～も\n解说：“简体小句/名词＋だけでなく～も”意为“除了A 之外B 也…”。“のみならず～も”是其书面语。",
+    "examples": [
+      {
+        "jp": "お金だけではないのも重要な要素があります。",
+        "cn": "不只是钱还有其他重要因素。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0268_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0268_N3.mp3"
+  },
+  {
+    "id": 269,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": ".～とともに、～",
+    "def": "165. .～とともに、～\n解说：接续为“动词（基本形）/名词+とともに”。有两种用法：①随着原因A 的动作、变化，B 的动作、变化同步进行；②A 与B 同时进行。",
+    "examples": [
+      {
+        "jp": "時代とともに、人々の価値観も変わってきた。",
+        "cn": "随着时代的变化，人们的价值观也改变了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0269_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0269_N3.mp3"
+  },
+  {
+    "id": 270,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～とはくらべものにならない",
+    "def": "166. ～とはくらべものにならない\n解说：表示“相差很大”的惯用表达方式。使用“（A は）B と（は）比べものにならない”的形式，由于使用助词“と”，所以必须明示比较\n对象。",
+    "examples": [
+      {
+        "jp": "彼女の美しさは写真とはくらべものにならない。",
+        "cn": "她的美是照片无法比拟的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0270_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0270_N3.mp3"
+  },
+  {
+    "id": 271,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～せい/～せいで/～せいか",
+    "def": "167. ～せい/～せいで/～せいか\n解说：陈述令人不快或不满意的事情的原因或理由，接续为“简体小句+せい”“二类形容词+なせい”“名词＋のせい”。表示原因不明时，用\n“～せいか”。",
+    "examples": [
+      {
+        "jp": "天気のせいで予定が変わってしまった。",
+        "cn": "因为天气原因计划不得不改变。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0271_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0271_N3.mp3"
+  },
+  {
+    "id": 272,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～その代わり",
+    "def": "168. ～その代わり\n解说：表示不能同意，无法答应某个提议或意见而提出一个替代方案。",
+    "examples": [
+      {
+        "jp": "高いけれどその代わり品質は抜群です。",
+        "cn": "虽然贵但是质量非常好。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0272_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0272_N3.mp3"
+  },
+  {
+    "id": 273,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～においても",
+    "def": "169. ～においても\n解说：“～において”表示“对于～”“在～方面”“就～而言”，后续可接“も”或“は”。",
+    "examples": [
+      {
+        "jp": "この問題は日本においても深刻だ。",
+        "cn": "这个问题在日本也很严重。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0273_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0273_N3.mp3"
+  },
+  {
+    "id": 274,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～（という）ことになる",
+    "def": "170. ～（という）ことになる\n解说：“动词（基本形）/名词+（という）ことになる”表示逻辑推理的结果。",
+    "examples": [
+      {
+        "jp": "彼が卒業するということになる。来年はどうなるのだろうか。",
+        "cn": "这意味着他要毕业了。明年会怎样呢。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0274_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0274_N3.mp3"
+  },
+  {
+    "id": 275,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "もしかして",
+    "def": "171. もしかして\n解说：用于尽管不能确定但是认为应该是那样，或者提出疑问等场合。近似表达还有“もしかすると”“もしかしたら”。",
+    "examples": [
+      {
+        "jp": "もしかして今日休みなのだろうか。",
+        "cn": "莫非今天休息吧。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0275_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0275_N3.mp3"
+  },
+  {
+    "id": 276,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～どうしても～ない",
+    "def": "172. ～どうしても～ない\n解说：表示尽管采用了各种各样的方法还是不能做成某事。",
+    "examples": [
+      {
+        "jp": "どうしても完成しない謎の問題があった。",
+        "cn": "有一个无论如何都无法完成的难题。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0276_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0276_N3.mp3"
+  },
+  {
+    "id": 277,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～一方だ",
+    "def": "解说：使用“动词（基本形）+一方だ”的形式，表示“向着一个方向不断发展”。",
+    "examples": [
+      {
+        "jp": "経済状況はどんどん悪化していく一方だ。",
+        "cn": "经济状况不断恶化下去。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0277_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0277_N3.mp3"
+  },
+  {
+    "id": 278,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～に対する",
+    "def": "解说：“A に対するB”表示动作、感情、态度针对的对象，A 为对象，B 是动作、感情、态度等。",
+    "examples": [
+      {
+        "jp": "消費者に対する企業の姿勢が問われている。",
+        "cn": "企业对消费者的态度受到质疑。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0278_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0278_N3.mp3"
+  },
+  {
+    "id": 279,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～わけがない",
+    "def": "解说：意思是“没有理由那样考虑”，表示强烈的否定。“わけ”表示理由。“が”可以换成“は”。",
+    "examples": [
+      {
+        "jp": "彼がそんなことを言うわけがない。",
+        "cn": "他不可能说那种话。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0279_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0279_N3.mp3"
+  },
+  {
+    "id": 280,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～ており",
+    "def": "解说：是“～ていて”连接两个句子时的郑重说法，通常用于书面语。",
+    "examples": [
+      {
+        "jp": "事情を説明しておきましょう。まず最初に背景から話を始めます。",
+        "cn": "让我说明一下情况。首先从背景开始说。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0280_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0280_N3.mp3"
+  },
+  {
+    "id": 281,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～こと",
+    "def": "解说：向对方吩咐必要的事情或书写注意事项等，常在句尾使用“动词（基本形/ない形）+こと”的形式，多用于书面语或正式文体的文章\n里。加“だ”用于口语中表示忠告。",
+    "examples": [
+      {
+        "jp": "私の夢は世界中を旅することです。",
+        "cn": "我的梦想是环游世界。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0281_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0281_N3.mp3"
+  },
+  {
+    "id": 282,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～を問わず",
+    "def": "解说：意思是“不论～”，“を”前面大多用“男女”“昼夜”等正反意义成对的词语，通常作书面语。",
+    "examples": [
+      {
+        "jp": "年齢を問わず誰でも楽しめる娯楽です。",
+        "cn": "不分年龄谁都能享受的娱乐。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0282_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0282_N3.mp3"
+  },
+  {
+    "id": 283,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～て初めて",
+    "def": "解说：表示某事项成立之后，与之关联的下一阶段的事才会发生。用于注意到以前没有注意到的事或能够完成以前无法完成的事等情形。",
+    "examples": [
+      {
+        "jp": "本を読み始めて初めて作者の気持ちが分かったような気がする。",
+        "cn": "开始读书后才仿佛理解了作者的心情。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0283_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0283_N3.mp3"
+  },
+  {
+    "id": 284,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～である",
+    "def": "解说：用于书面语的简体，根据谓语形式，可以分为“～だ”和“～である”两种。“～だ”用于与关系密切的人之间的谈话或者日记。“～\nである”作为书面语比“～だ”更正式，用于论文或者评论文章，过去形式是“～であった”。",
+    "examples": [
+      {
+        "jp": "彼は学生である。",
+        "cn": "他是学生。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0284_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0284_N3.mp3"
+  },
+  {
+    "id": 285,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～ことから",
+    "def": "解说：是说明事由的表达方式，所表示的因果关系不是说话人自己认为的，而是别人认为的或是一般看法。",
+    "examples": [
+      {
+        "jp": "昔のことを振り返るとたくさんの思い出が浮かんでくる。",
+        "cn": "回顾过去涌上很多回忆。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0285_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0285_N3.mp3"
+  },
+  {
+    "id": 286,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "決して～ない",
+    "def": "解说：副词“決して”与否定表达连用，是对否定的强调。表示否定判断，一般不用于观察事实。",
+    "examples": [
+      {
+        "jp": "決して忘れられない経験をしたことがある。",
+        "cn": "有过绝对忘不掉的经验。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0286_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0286_N3.mp3"
+  },
+  {
+    "id": 287,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～からといって～とは限らない",
+    "def": "解说：“简体小句+とは限らない”表示部分否定，说明存在例外情况。",
+    "examples": [
+      {
+        "jp": "忙しいからといって健康を犠牲にしてはいけない。",
+        "cn": "虽然忙但不可以牺牲健康。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0287_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0287_N3.mp3"
+  },
+  {
+    "id": 288,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～を占める",
+    "def": "解说：“数量词+を占める”表示某人或某物在整体当中所占的数量比例。",
+    "examples": [
+      {
+        "jp": "日本の人口の約七割が都市部を占めている。",
+        "cn": "日本大约七成的人口集中在城市地区。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0288_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0288_N3.mp3"
+  },
+  {
+    "id": 289,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～のに",
+    "def": "解说：用于说明事情的结果与说话人的想法相反的情形，此时“のに”后的部分经常省略。",
+    "examples": [
+      {
+        "jp": "約束したのに守らないのは困るものだ。",
+        "cn": "约定了却不遵守真让人困扰。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0289_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0289_N3.mp3"
+  },
+  {
+    "id": 290,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "ご～いただく",
+    "def": "解说：“ご/お＋动词（去ます形）+いただく”是抬高动作实施者的表达方式，，表示说话人从动作实施者那里得到好处。动词如果是和语词，\n前面用“お”，是汉字名词的话就用“ご”。",
+    "examples": [
+      {
+        "jp": "ご確認いただければ幸いです。",
+        "cn": "如果您能确认一下就好了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0290_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0290_N3.mp3"
+  },
+  {
+    "id": 291,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～抜きで",
+    "def": "解说：动词“抜く”是去除的意思，“名词+抜き”表示平常总伴随的东西不在一起了。还可以用“～は抜きにして”的表达。",
+    "examples": [
+      {
+        "jp": "この問題は話し合い抜きで解決できない。",
+        "cn": "这个问题不经过讨论是无法解决的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0291_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0291_N3.mp3"
+  },
+  {
+    "id": 292,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "ほかにも",
+    "def": "解说：副词性表达方式“ほかに”后续“も”，表示除了话题中谈的以外还有其他事物。",
+    "examples": [
+      {
+        "jp": "この店にはラーメンのほかにもうどんがある。",
+        "cn": "这家店除了拉面还有乌冬面。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0292_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0292_N3.mp3"
+  },
+  {
+    "id": 293,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "ことに",
+    "def": "解说：“动词（た形）＋ことに”“二类形容词な/一类形容词+ことに”用于表示说话人的心情，前接内容为说话人对主句内容进行主观评价\n的词语。",
+    "examples": [
+      {
+        "jp": "何事にも一生懸命に取り組むことが大切です。",
+        "cn": "做任何事都要全力以赴是很重要的。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0293_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0293_N3.mp3"
+  },
+  {
+    "id": 294,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～（よう）とする",
+    "def": "解说：“动词（意志形）+とする”有两种用法，一是表示动作意图或尝试实现某动作，主语多为具有意志的人或动物。二是以“ようとして\nいる”的形式表示事情即将发生时的状态，多用于表示自然现象等无意志的动作。",
+    "examples": [
+      {
+        "jp": "出かけようとしたときに雨が降り出した。",
+        "cn": "正要出门的时候下起了雨。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0294_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0294_N3.mp3"
+  },
+  {
+    "id": 295,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～を～にした～/～を～とした～",
+    "def": "解说：在“A をB にした+名词”和“A をB とした+名词”两个表达中，B 使用“もと、中心、基準”等表示来源、材料或基准等的名词，A\n表示B 的内容。",
+    "examples": [
+      {
+        "jp": "ここを拠点にした活動が広がっている。",
+        "cn": "以此据点开展的活动正在扩展。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0295_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0295_N3.mp3"
+  },
+  {
+    "id": 296,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～うちに",
+    "def": "解说：“简体小句+うちに”“名詞の/二类形容词な＋うちに”表示在一定的时间里发生了某动作。否定形式为“～ないうちに”。",
+    "examples": [
+      {
+        "jp": "若いうちにいろんな経験をしておきたい。",
+        "cn": "年轻时候想多经历各种事。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0296_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0296_N3.mp3"
+  },
+  {
+    "id": 297,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～申し上げる",
+    "def": "解说：动词“申し上げる”是“言う”的自谦语，是抬高对方地位的表达方式。还有以“ご/お＋动词（去ます形）+申し上げる”的形式抬\n高动作接受者的用法。",
+    "examples": [
+      {
+        "jp": "皆様におかれましてはますますご清祥のこととお慶び申し上げます。",
+        "cn": "祝大家身体健康万事如意。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0297_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0297_N3.mp3"
+  },
+  {
+    "id": 298,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～次第",
+    "def": "解说：“动词去ます形”后续“次第”，表示一有动作发生，就立刻进行后一个动作，与“～たら、すぐに”相同。",
+    "examples": [
+      {
+        "jp": "決まり次第お知らせいたします。",
+        "cn": "确定后马上通知您。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0298_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0298_N3.mp3"
+  },
+  {
+    "id": 299,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～にひびが入る",
+    "def": "解说：意为陶器、玻璃、骨头等较硬的物体上出现了裂痕，也比喻人际关系出现了不和谐。",
+    "examples": [
+      {
+        "jp": "壁にひびが入っている。",
+        "cn": "墙上有裂缝。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0299_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0299_N3.mp3"
+  },
+  {
+    "id": 300,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～いいですよ",
+    "def": "解说：“いいです”除了表示“好”的意思外，还表示“拒绝对方提议”的意思，是拒绝的委婉、礼貌的表达方式。",
+    "examples": [
+      {
+        "jp": "この店は安くて美味しいですよ。",
+        "cn": "这家店又便宜又好吃哦。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0300_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0300_N3.mp3"
+  },
+  {
+    "id": 301,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～限り",
+    "def": "解说：“限り”前接表示时间的名词，强调仅限于该时间为止，后续还可接“で”。",
+    "examples": [
+      {
+        "jp": "生きている限り挑戦し続けるつもりです。",
+        "cn": "只要活着就继续挑战下去。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0301_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0301_N3.mp3"
+  },
+  {
+    "id": 302,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～つつある",
+    "def": "解说：“动词去ます形”后续“つつある”表示情况逐渐发生变化或动作朝着完成的方向发展。",
+    "examples": [
+      {
+        "jp": "デジタル化が進展しつつある。",
+        "cn": "数字化正在不断进展。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0302_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0302_N3.mp3"
+  },
+  {
+    "id": 303,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～には～とある",
+    "def": "解说：“～には，[引用内容]＋とある”表示引用，即书或文章中记载着该引用内容，是书面表达。",
+    "examples": [
+      {
+        "jp": "掲示板には注意事項とある。",
+        "cn": "布告栏上写着注意事项。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0303_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0303_N3.mp3"
+  },
+  {
+    "id": 304,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～ならびに",
+    "def": "解说：表示列举，基本用法与“と”相同，列举对象为三个以上时，用“A、B、C…、ならびにX”的形式，只能连接同类事物，是书面语。",
+    "examples": [
+      {
+        "jp": "社長ならびに役員一同がお祝い申し上げます。",
+        "cn": "董事长兼总经理向大家祝贺。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0304_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0304_N3.mp3"
+  },
+  {
+    "id": 305,
+    "level": "N3",
+    "lv_label": "N3",
+    "title": "～に伴って",
+    "def": "解说：“动词简体形+のに伴って”“名词+に伴って”，表示伴随某个重大事件连带发生了另外的事件。",
+    "examples": [
+      {
+        "jp": "経済成長に伴って環境問題が深刻化してきた。",
+        "cn": "随着经济增长环境问题日趋严重。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0305_N3.mp3"
+    ],
+    "audioFile": "grammar_audio/0305_N3.mp3"
+  },
+  {
+    "id": 306,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～は～です/～は～ではありません",
+    "def": "1. ～は～です/～は～ではありません\n相当于汉语的“……是……/……不是……”。助词“は”用于提示主题。",
+    "examples": [
+      {
+        "jp": "私は学生です。",
+        "cn": "我是学生。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0306_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0306_N5-N4.mp3"
+  },
+  {
+    "id": 307,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～は～ですか",
+    "def": "2. ～は～ですか\n疑问句，相当于汉语的“……是……吗？”「か」是疑问助词。接在肯定句的句尾。",
+    "examples": [
+      {
+        "jp": "あなたは日本人ですか。",
+        "cn": "你是日本人吗？"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0307_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0307_N5-N4.mp3"
+  },
+  {
+    "id": 308,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "これ/それ/あれは～です",
+    "def": "3. これ/それ/あれは～です\n「これ、それ、あれ」都是指示代词，该句型由上面的「～は～です」变化得到，意思是“这个/那个是……”。\n（1）当说话人和听话人相隔一段距离，面对面时：\n「これ」：距离说话人较近的事物。\n「それ」：距离听话人较近的事物。\n「あれ」：举例说话人和听话人都比较远的事物。\n（2）当说话人和听话人位于同一位置，面向不同方向时：\n「これ」：距离说话人、听话人较近的事物。\n「それ」：距离听话人、听话人较远的事物。\n「あれ」：距离听话人、听话人更远的事物。",
+    "examples": [
+      {
+        "jp": "これは私のペンです。それは消しゴムです。あれはノートです。",
+        "cn": "这是我的笔。那是橡皮。那是一本笔记本。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0308_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0308_N5-N4.mp3"
+  },
+  {
+    "id": 309,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "この/その/あのは～です",
+    "def": "4. この/その/あのは～です\n「この、その、あの」是修饰语，后面接名词。其表示的位置关系同「これ、それ、あれ」相同。",
+    "examples": [
+      {
+        "jp": "この花はとてもきれいです。この店は安いです。",
+        "cn": "这朵花很漂亮。这家店很便宜。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0309_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0309_N5-N4.mp3"
+  },
+  {
+    "id": 310,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "ここ/そこ/あそこは～です",
+    "def": "5. ここ/そこ/あそこは～です\n「ここ、そこ、あそこ」用来指示场所，其表示的位置关系同「これ、それ、あれ」相同。",
+    "examples": [
+      {
+        "jp": "ここは学校です。そこは図書館です。あそこは公園です。",
+        "cn": "这里是学校。那里是图书馆。那边是公园。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0310_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0310_N5-N4.mp3"
+  },
+  {
+    "id": 311,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "だれですか/何ですか/どれですか/どの～ですか/どこですか",
+    "def": "6. だれですか/何ですか/どれですか/どの～ですか/どこですか\n「だれですか」：不知道是什么人时使用。\n「何ですか」：不知道是什么事物时使用。\n「どれですか」：三个以上事物中不能确定是哪一个时使用。\n「どの～ですか」：三个以上事物中不能确定是哪一个时使用，需要和后面的名词连用。\n「どこですか」：不知道在哪里时使用。",
+    "examples": [
+      {
+        "jp": "これは誰のですか。",
+        "cn": "这是谁的？"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0311_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0311_N5-N4.mp3"
+  },
+  {
+    "id": 312,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～（場所）に～（物/人）があります/います",
+    "def": "7. ～（場所）に～（物/人）があります/います\n表示“（某处）有（人或物）”。\nあります：用于花、草、桌子等不具有意志的事物。\nいます：用于人、动物、昆虫等具有意志的事物。",
+    "examples": [
+      {
+        "jp": "部屋に猫がいます。",
+        "cn": "房间里有猫。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0312_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0312_N5-N4.mp3"
+  },
+  {
+    "id": 313,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～(物/人）は～（場所）にあります/います",
+    "def": "8. ～(物/人）は～（場所）にあります/います\n表示“（人或物）在（某处）”。",
+    "examples": [
+      {
+        "jp": "本は机の上にあります。",
+        "cn": "书在桌子上。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0313_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0313_N5-N4.mp3"
+  },
+  {
+    "id": 314,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ます／～ません／～ました／～ませんでした",
+    "def": "9. ～ます／～ません／～ました／～ませんでした\n表示动词时态的变化。\n～ます：现在肯定\n～ません：现在否定\n～ました：过去肯定\n～ませんでした：过去否定",
+    "examples": [
+      {
+        "jp": "私は毎日日本語を勉強します。昨日は勉強しませんでした。",
+        "cn": "我每天学习日语。昨天没有学习。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0314_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0314_N5-N4.mp3"
+  },
+  {
+    "id": 315,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～から～まで～",
+    "def": "10. ～から～まで～\n「～から～まで」可以译作“从……到……”。既可以表示某动作发生的某个时期。也可以表示动作移动的范围。",
+    "examples": [
+      {
+        "jp": "九時から五時まで働きます。月曜日から金曜日までです。",
+        "cn": "从九点工作到五点。从周一到周五。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0315_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0315_N5-N4.mp3"
+  },
+  {
+    "id": 316,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "に/へ/から/で",
+    "def": "11. に/へ/から/で\n名（时间）＋に＋动：表示动作发生的时间。\n名（场所）＋へ＋动：表示移动行为的目的地。\n名（场所）＋から＋动：表示动作移动的起点。\n名（场所）＋で＋动：表示动作进行的场所。\n名（工具）＋で＋动：即表示交通工具，也表示其他手段和原材料。",
+    "examples": [
+      {
+        "jp": "学校へ行きます。駅から家まで歩きます。バスで移動します。",
+        "cn": "去学校。从车站走到家。坐巴士移动。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0316_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0316_N5-N4.mp3"
+  },
+  {
+    "id": 317,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名を动",
+    "def": "12. 名を动\n动作的对象用助词「を」提示。",
+    "examples": [
+      {
+        "jp": "彼は日本へ旅行に行きます。",
+        "cn": "他去日本旅行。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0317_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0317_N5-N4.mp3"
+  },
+  {
+    "id": 318,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名1（人）は名2（人）に",
+    "def": "13. 名1（人）は名2（人）に\n名3（物）をあげます\n相当于汉语的“给”。物品的主要移动方向是给别人，不能是给我。所以名词1 可以是第一、二、三人称；名词2 可以是第二、三人称。",
+    "examples": [
+      {
+        "jp": "田中さんは鈴木さんに本をあげました。",
+        "cn": "田中给了铃木一本书。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0318_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0318_N5-N4.mp3"
+  },
+  {
+    "id": 319,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名1（人）は",
+    "def": "14. 名1（人）は\n名2（人）に\n名3（物）をもらいます\n相当于汉语的“得到；接受”。一定是从别人那里得到，而不是从我这得到。赠送者用“に”提示，赠送者也可以看作是物品移动的起点，用\n助词“から”提示。",
+    "examples": [
+      {
+        "jp": "私は会社員です。",
+        "cn": "我是公司职员。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0319_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0319_N5-N4.mp3"
+  },
+  {
+    "id": 320,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名1（人）は",
+    "def": "15. 名1（人）は\n名2（人）に名3（物）をくれます\n相当于汉语的“给我”。这个“我”不仅指的是我，也可以指和我关系亲密的家人等。",
+    "examples": [
+      {
+        "jp": "私は大阪に住んでいます。",
+        "cn": "我住在大阪。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0320_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0320_N5-N4.mp3"
+  },
+  {
+    "id": 321,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名（人）に会います",
+    "def": "16. 名（人）に会います\n相当于汉语的“见”。所见到的对象用「に」提示。",
+    "examples": [
+      {
+        "jp": "私は友達に会います。",
+        "cn": "我去见朋友。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0321_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0321_N5-N4.mp3"
+  },
+  {
+    "id": 322,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "一类形容词",
+    "def": "17. 一类形容词\n一类形容词是指以“い”结尾的形容词，这类形容词在做谓语时直接在“い”后加“です”。其否定式、过去式、过去否定式的表现如下图：\n肯定\n否定\n过去\n过去否定\n熱いです\n熱くないです\n熱くありません\n熱かったです\n熱くなかったです\n熱くありませんでした",
+    "examples": [
+      {
+        "jp": "今日は暑い日です。",
+        "cn": "今天是炎热的日子。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0322_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0322_N5-N4.mp3"
+  },
+  {
+    "id": 323,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "二类形容词",
+    "def": "18. 二类形容词\n二类形容词是不以“い”结尾的形容词，做谓语时要在后面加上“です”。过去式是“でした”。其否定式、过去式、过去否定式的表现如下\n图：\n肯定\n否定\n过去\n过去否定\n有名で\nす\n有名ではありませ\nん\n有名でした\n有名ではありませんでした\n有名じゃありませんでした",
+    "examples": [
+      {
+        "jp": "この料理は静かではありません。",
+        "cn": "这道菜（句型示例：彼は親切です。）"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0323_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0323_N5-N4.mp3"
+  },
+  {
+    "id": 324,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "一类形容词＋名/二类形容词＋な＋名",
+    "def": "19. 一类形容词＋名/二类形容词＋な＋名\n一类形容词可直接修饰名词；二类形容词修饰名词是要用“二类形容词＋な＋名词”\n的形式。",
+    "examples": [
+      {
+        "jp": "彼女はきれいな花です。",
+        "cn": "她是漂亮的花。（示例说明形容词修饰名词）"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0324_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0324_N5-N4.mp3"
+  },
+  {
+    "id": 325,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "あまり＋否定",
+    "def": "20. あまり＋否定\n「あまり」是程度副词，它与后面的否定形式搭配，表示程度不高，“不太/不怎么……”。",
+    "examples": [
+      {
+        "jp": "あまり寝ません。あまり飲みません。体調がよくありません。",
+        "cn": "不太睡觉。不太喝酒。身体不太好。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0325_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0325_N5-N4.mp3"
+  },
+  {
+    "id": 326,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "どんな～ですか/どうですか",
+    "def": "21. どんな～ですか/どうですか\nどんな～ですか：相当于汉语的“什么样的”。在询问人或事物的性质时使用。\nどうですか：相当于汉语的“怎么样”。在询问对方对某状态的意见或感想时使用。",
+    "examples": [
+      {
+        "jp": "どんな映画が好きですか。",
+        "cn": "你喜欢什么样的电影？"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0326_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0326_N5-N4.mp3"
+  },
+  {
+    "id": 327,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名1 は名2 が一类/二类形容词です",
+    "def": "在该句型中可以使用表示情感的形容词。如“好き”“嫌い”“怖い”等等。\n名词1，是情感的主体；名词2，是情感的对象。",
+    "examples": [
+      {
+        "jp": "この町は景色がきれいです。",
+        "cn": "这个城镇风景很美。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0327_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0327_N5-N4.mp3"
+  },
+  {
+    "id": 328,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名1 は名2 がわかります/できます",
+    "def": "23. 名1 は名2 がわかります/できます\n该句型表示“（名1）懂……/会……”。除了“わかります”“できます”外，还可以使用“上手です”“下手です”“苦手です”等表示能力的\n词，相当于“（名1）擅长……/不擅长……”。",
+    "examples": [
+      {
+        "jp": "私は漢字がわかります。中国語が理解できます。",
+        "cn": "我看得懂汉字。能理解中文。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0328_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0328_N5-N4.mp3"
+  },
+  {
+    "id": 329,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～から/～だから",
+    "def": "24. ～から/～だから\n“～から”和“～だから”都可以用于说明原因、理由。\n～から：用于说明原因、理由时，接在陈述原因、理由的小句句尾。通常是在说明原因、理由之外再陈述结论，但有时也可以先陈述结论再\n说明原因、理由。\n～だから：表示原因、理由的连词。相当于汉语中的“所以”，它的礼貌说法是「ですから」。这个词一般独立使用，使用于表示结果的句子\n前面。",
+    "examples": [
+      {
+        "jp": "疲れているから休みたいと思います。寒いから窓を閉めます。",
+        "cn": "因为累了想休息。因为冷把窗户关上。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0329_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0329_N5-N4.mp3"
+  },
+  {
+    "id": 330,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～より/～のほうが/～ほど",
+    "def": "25. ～より/～のほうが/～ほど\n三者都用来表示比较。\n名1 は名2 より一类形容词/二类形容词です：表示“‘名词1’比‘名词2’更……”。\n名1 より名2 のほうが一类形容词/二类形容词です：表示“‘名词2’比‘名词1’更……”。\n名1 は名2 ほど一类形容词くないです/二类形容词ではありません：表示“‘名词1’没有‘名词2’……”。",
+    "examples": [
+      {
+        "jp": "北京より東京の方が大きいです。妹より弟のほうが背が高いです。",
+        "cn": "东京比北京大。弟弟比妹妹高。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0330_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0330_N5-N4.mp3"
+  },
+  {
+    "id": 331,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名（时间）＋动",
+    "def": "26. 名（时间）＋动\n表示时间数量的词和动词一起使用时，说明动作、状态的持续时间。",
+    "examples": [
+      {
+        "jp": "私は毎朝七時に起きます。",
+        "cn": "我每天早上七点起床。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0331_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0331_N5-N4.mp3"
+  },
+  {
+    "id": 332,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名（时间）に名（次数）＋动",
+    "def": "27. 名（时间）に名（次数）＋动\n表示在一定时间内进行若干次动作。“に”在这里的用法是表示频率。",
+    "examples": [
+      {
+        "jp": "私は週に三回ジムに行きます。",
+        "cn": "我每周去三次健身房。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0332_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0332_N5-N4.mp3"
+  },
+  {
+    "id": 333,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名（场所) へ动に行きます/来ます",
+    "def": "28. 名（场所) へ动に行きます/来ます\n是一个比较常用的句型。考试中出现的频率比较高。意思是“去某地做某事或来某地做某事”。表示行为目的。“に”前面接动词的“去ます\n形”表示目的。",
+    "examples": [
+      {
+        "jp": "私は図書館へ本を借りに行きます。",
+        "cn": "我去图书馆借书。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0333_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0333_N5-N4.mp3"
+  },
+  {
+    "id": 334,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～てから",
+    "def": "29. ～てから\n～てから：表示两个以上的动作按照时间顺序相继发生。但“～てから”不能在一个句子中反复使用两次以上。",
+    "examples": [
+      {
+        "jp": "食事をしてから出掛けます。眠ってから歯を磨きます。",
+        "cn": "吃完饭再出门。睡着之后再刷牙。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0334_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0334_N5-N4.mp3"
+  },
+  {
+    "id": 335,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～てもいいです/～てはいけません",
+    "def": "30. ～てもいいです/～てはいけません\n“～てもいいです”表示许可，相当于汉语的“可以……”。而“～てはいけません”则表示禁止，相当于汉语的“不能……”。",
+    "examples": [
+      {
+        "jp": "ここで写真を撮ってもいいですよ。階段を走ってはいけませんよ。",
+        "cn": "在这里拍照可以哦。不可以跑楼梯哦。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0335_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0335_N5-N4.mp3"
+  },
+  {
+    "id": 336,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "“に”和“へ”的用法",
+    "def": "31. “に”和“へ”的用法\n“に”和“へ”在表示“移动动词的目的地”时可以互换使用。例如：\n李さんは家に/へ帰りました。（小李回家了。）\n除此之外，“に”还有另外五种用法，这些都无法用“へ”来替换。\n①表示存在的场所：公園にベンチがあります。（公园里有长椅。）\n②表示时间：5 時に帰ります。（5 点回家。）\n③表示动作的对象：友達に会います。（和朋友见面。）\n④表示移动行为的目的：本を買いに行きます。（去买书。）\n⑤表示附着点：車に乗ります。（乘车。）",
+    "examples": [
+      {
+        "jp": "私は東京へ行きます。東京に友達がいます。",
+        "cn": "我去东京。东京有朋友。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0336_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0336_N5-N4.mp3"
+  },
+  {
+    "id": 337,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ています",
+    "def": "32. ～ています\n“动词て＋います”有两种表达用法。一是表示动作正在进行；二是表示动作结束后留下的结果状态。",
+    "examples": [
+      {
+        "jp": "今テレビを見ています。本を読んでいます。音楽を聴いています。",
+        "cn": "现在在看电视。在看书。在听音乐。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0337_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0337_N5-N4.mp3"
+  },
+  {
+    "id": 338,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "まだ＋否定",
+    "def": "33. まだ＋否定\n相当于汉语的“还没……”。表示还没达到所询问的内容的程度。此外，对用“もう”提问的句子做否定回答时，使用“まだ～ていません”\n的表达。",
+    "examples": [
+      {
+        "jp": "まだ分かりません。まだ覚えていません。まだ完成していません。",
+        "cn": "还不懂。还没记住。还没完成。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0338_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0338_N5-N4.mp3"
+  },
+  {
+    "id": 339,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "表示“愿望”的句型",
+    "def": "34. 表示“愿望”的句型\n在表示“愿望”时，有两种表达方式\n①名1 は名2 がほしいです：“名词1”是愿望主题，“名词2”是表示愿望的对象。相当于汉语的“（名1）想要（名2）”。\n②名1 は名2 を动たいです：“名词1”是愿望主体，“名词2”是希望进行动作的对象。相当于汉语的“（名1）想……”。",
+    "examples": [
+      {
+        "jp": "私は日本に行きたいです。",
+        "cn": "我想去日本。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0339_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0339_N5-N4.mp3"
+  },
+  {
+    "id": 340,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ませんか/～ましょう",
+    "def": "35. ～ませんか/～ましょう\n二者都可以表示提议。“～ませんか”相当于汉语的“……怎么样？”“～ましょう”相当于汉语的“……吧”。",
+    "examples": [
+      {
+        "jp": "一緒に夕食を食べましょう。帰りましょう。次は何をしましょうか。",
+        "cn": "一起吃晚饭吧。回去吧。接下来做什么好呢？"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0340_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0340_N5-N4.mp3"
+  },
+  {
+    "id": 341,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "形容词性质、状态发生变化的表达",
+    "def": "36. 形容词性质、状态发生变化的表达\n①一类形容词なります/二类形容词になります\n表示自然而然，不受外力作用而发生的变化。相当于汉语的“变得……”。\n②一类形容词します/二类形容词にします\n表示因主语的意志性动作、作用而发生的变化。相当于汉语的“把……变得……”。",
+    "examples": [
+      {
+        "jp": "葉っぱが黄色くなりました。",
+        "cn": "树叶变黄了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0341_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0341_N5-N4.mp3"
+  },
+  {
+    "id": 342,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ほうがいいです",
+    "def": "37. ～ほうがいいです\n表示比较两个事物以上的性质，认为其中一个比较好。一类形容词可直接和“ほうがいいです”连用，二类形容词需加上“な”后再加上“ほ\nうがいいです”。",
+    "examples": [
+      {
+        "jp": "もっと練習したほうがいいです。医者に行ったほうがいいですよ。",
+        "cn": "应该再多练习。最好去看医生哦。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0342_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0342_N5-N4.mp3"
+  },
+  {
+    "id": 343,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ないでください",
+    "def": "38. ～ないでください\n动词ない形＋で＋ください，表示否定的命令。相当于汉语的“请不要……”。",
+    "examples": [
+      {
+        "jp": "廊下を走らないでください。飲食しないでください。",
+        "cn": "请不要在走廊跑步。请不要饮食。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0343_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0343_N5-N4.mp3"
+  },
+  {
+    "id": 344,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～なければなりません",
+    "def": "39. ～なければなりません\n将动词的“ない形”换成“なければなりません”，表示必须。口语中可以用作“～ないとはいけません”“～ないと”。",
+    "examples": [
+      {
+        "jp": "宿題を出さなければなりません。テストの準備をしなければなりません。",
+        "cn": "必须交作业。必须准备考试。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0344_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0344_N5-N4.mp3"
+  },
+  {
+    "id": 345,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词基本形＋ことができます",
+    "def": "40. 动词基本形＋ことができます\n既可以表示能力，相当于汉语的“能够……；会……”；也可以用来表示可能和允许，相当于汉语的“可以……”。",
+    "examples": [
+      {
+        "jp": "私はピアノを弾くことができます。",
+        "cn": "我会弹钢琴。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0345_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0345_N5-N4.mp3"
+  },
+  {
+    "id": 346,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名は动词基本形ことです",
+    "def": "41. 名は动词基本形ことです\n当谓语部分的内容是一种动作、行为时使用这个句型。“こと”其实在这里的作用是将动作名词化。",
+    "examples": [
+      {
+        "jp": "私の趣味は音楽を聞くことです。",
+        "cn": "我的爱好是听音乐。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0346_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0346_N5-N4.mp3"
+  },
+  {
+    "id": 347,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词た形＋ことがあります",
+    "def": "42. 动词た形＋ことがあります\n表示过去的经历，相当于汉语的“（曾经）……过”。通常用于至少半年以前发生的事情。其否定形式为“动词た形＋ことがありません”。",
+    "examples": [
+      {
+        "jp": "私は富士山に登ったことがあります。",
+        "cn": "我爬过富士山。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0347_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0347_N5-N4.mp3"
+  },
+  {
+    "id": 348,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词基本形＋前に/动词た形＋後で",
+    "def": "43. 动词基本形＋前に/动词た形＋後で\n这两个句型是考试中常出现的考点，可以结合记忆。二者除了前项可以接动词外，还可以接“名词＋の”。\n动词基本形＋前に：表示一个动作在另一个动作之前发生。\n动词た形＋後で：表示一个动作在另一个动作之后发生。",
+    "examples": [
+      {
+        "jp": "食事の前に手を洗います。食事の後で食器を洗います。",
+        "cn": "饭前洗手。饭后洗餐具。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0348_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0348_N5-N4.mp3"
+  },
+  {
+    "id": 349,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词た形＋ほうがいいです",
+    "def": "44. 动词た形＋ほうがいいです\n表示对人的建议、劝诫。相当于汉语的“……比较好；最好……”。其否定表达为“动词ない形＋ほうがいいです”，表示“不……比较好；\n最好不……”。",
+    "examples": [
+      {
+        "jp": "風邪を引いたなら、薬を飲んだほうがいいです。",
+        "cn": "如果感冒了，最好吃药。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0349_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0349_N5-N4.mp3"
+  },
+  {
+    "id": 350,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "日语中的简体形和敬体形",
+    "def": "45. 日语中的简体形和敬体形\n日语中的敬体形是我们常见的“です”“ます”形，表达一种礼貌，都用于正式场合。在对长辈、上级、陌生人以及关系疏远者时都应该使用\n敬体。\n而日语中的简体形则是不使用“です”“ます”的形式，多用于对自己的同辈或晚辈以及关系比较密切的人之间。",
+    "examples": [
+      {
+        "jp": "私は行く。（简体）私は行きます。（敬体）",
+        "cn": "我去。（简体）我去。（敬体）"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0350_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0350_N5-N4.mp3"
+  },
+  {
+    "id": 351,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～たり～たりします/～たり～たりです",
+    "def": "46. ～たり～たりします/～たり～たりです\n用来表示列举若干种有代表性的事物。当一类形容词、二类形容词和名词接“たり”时，句尾并不是总要后续“です”，也可以接续其他形式。",
+    "examples": [
+      {
+        "jp": "休みの日は読書をしたり、映画を見たりします。",
+        "cn": "休息日我看看书、看看电影。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0351_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0351_N5-N4.mp3"
+  },
+  {
+    "id": 352,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "名词＋によって",
+    "def": "47. 名词＋によって\n日语能力考的一个高频语法点，表示根据、依据。相当于汉语的“根据……（不同）；因……（而不同）”。用在句尾时可以直接用作“～によ\nります”。",
+    "examples": [
+      {
+        "jp": "国によって文化が違います。",
+        "cn": "根据国家不同，文化也不同。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0352_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0352_N5-N4.mp3"
+  },
+  {
+    "id": 353,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "小句＋か/小句＋かどうか",
+    "def": "48. 小句＋か/小句＋かどうか\n这个句型在日语能力考的阅读中经常出现，口语中也经常使用，是一个重点句型。用来表示某种不确定的内容。相当于汉语的“是不是……；\n是否……”。",
+    "examples": [
+      {
+        "jp": "彼が来るかどうか分かりません。",
+        "cn": "不知道他会不会来。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0353_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0353_N5-N4.mp3"
+  },
+  {
+    "id": 354,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～と思います",
+    "def": "49. ～と思います\n表示说话人的思考内容。“と”前面的小句谓语必须是简体形。\n50．～のです/～んです\n表示所讲的内容与前句或前项内容有关联。用于说明状况或解释原因。“～のです”多用于书面语，而“～んです”多用于口语。\n51．～について\n相当于汉语的“关于……”。后项常接“考えます（思考）”“思います（想）”“研究します（研究）”“論議します（议论）”等表示思维活动\n的词语。",
+    "examples": [
+      {
+        "jp": "明日は晴れると思います。合格できると思います。",
+        "cn": "我想明天会放晴。我想能及格。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0354_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0354_N5-N4.mp3"
+  },
+  {
+    "id": 355,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词简体形＋名词",
+    "def": "52. 动词简体形＋名词\n动词简体形修饰名词。既可以是动词的基本形，也可以是动词过去式的简体形。前者表示习惯或将要发生的动作，后者表示已经完成的动作。",
+    "examples": [
+      {
+        "jp": "これは私が買った本です。",
+        "cn": "这是我买的书。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0355_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0355_N5-N4.mp3"
+  },
+  {
+    "id": 356,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "小句（动词简体形/一类形容词/二类形容词/名词）＋名词",
+    "def": "53. 小句（动词简体形/一类形容词/二类形容词/名词）＋名词\n“小句＋名词”在句中可以看作是一个名词短语，既可以用作主语，也可以用作状语、宾语以及动作的对象。这里要注意的是要分清大主语\n和小主语，小主语不能用“は”来表示。",
+    "examples": [
+      {
+        "jp": "これは彼女が書いた手紙です。",
+        "cn": "这是她写的信。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0356_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0356_N5-N4.mp3"
+  },
+  {
+    "id": 357,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "小句（动词简体形）＋のは/のを",
+    "def": "54. 小句（动词简体形）＋のは/のを\n“小句＋の”其实就是将动词名词化，表示“做某动作”的意思。这种名词化形式做主语时用“のは”，做宾语时用“のを”。",
+    "examples": [
+      {
+        "jp": "日本語を勉強するのは楽しいです。",
+        "cn": "学习日语很开心。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0357_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0357_N5-N4.mp3"
+  },
+  {
+    "id": 358,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～かもしれません",
+    "def": "55. ～かもしれません\n表示有可能发生某事，发生的概率一般在百分之五十左右。动词和一类形容词可以直接接“かもしれません”，而二类形容词和名词则把简体\n形的“だ”换成“かもしれません”即可。",
+    "examples": [
+      {
+        "jp": "不合格かもしれません。遅刻するかもしれません。",
+        "cn": "可能不及格。可能迟到。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0358_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0358_N5-N4.mp3"
+  },
+  {
+    "id": 359,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ながら",
+    "def": "56. ～ながら\n表示同一个主体同时进行两项动作，相当于汉语的“一边……一边……”。其中后面的动作是主要动作。其接续方式为“动词ます”形去掉“ま\nす”加“ながら”。",
+    "examples": [
+      {
+        "jp": "テレビを見ながら食事をする人が増えています。歩きながらスマホを見るのは危ないです。",
+        "cn": "边看电视边吃饭的人增加了。边走路边看手机很危险。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0359_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0359_N5-N4.mp3"
+  },
+  {
+    "id": 360,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ています（反复、习惯）",
+    "def": "57. ～ています（反复、习惯）\n在第四单元讲到了“～ています”表示动作正在进行和动作的结果、状态。除此之外，“～ています”还可以表示反复或习惯性的动作。在表\n示习惯性的动作时也可以用“ます形”来代替。",
+    "examples": [
+      {
+        "jp": "毎晩十一時に寝ています。毎日七時に起きっています。",
+        "cn": "每晚十一点睡。每天七点起床。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0360_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0360_N5-N4.mp3"
+  },
+  {
+    "id": 361,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～てあげます/～てもらいます/～てくれます",
+    "def": "58. ～てあげます/～てもらいます/～てくれます\n～てあげます：表示说话人或说话人的一方为别人做某事，不能面对尊长使用。\n～てもらいます：表示说话人请别人做某事或说话人承受了由别人的动作带来的恩惠。\n～てくれます：表示说话人以外的主语为说话人或说话人一方的人做某事。",
+    "examples": [
+      {
+        "jp": "私は彼女に花をあげました。彼女は私にチョコをくれました。私は彼女に教えてもらいました。",
+        "cn": "我给了她花。她给了我巧克力。我请她教我。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0361_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0361_N5-N4.mp3"
+  },
+  {
+    "id": 362,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "それに",
+    "def": "59. それに\n用于前后句的内容为累加关系。在能力考考试中经常出现。相当于汉语的“而且……”。",
+    "examples": [
+      {
+        "jp": "このレストランは値段が高いそれにサービスもいいです。",
+        "cn": "这家餐厅价格贵而且服务也很好。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0362_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0362_N5-N4.mp3"
+  },
+  {
+    "id": 363,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词命令形",
+    "def": "60. 动词命令形\n表示说话人对听话人下命令时的表达方式。",
+    "examples": [
+      {
+        "jp": "早く来い！",
+        "cn": "快点来！"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0363_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0363_N5-N4.mp3"
+  },
+  {
+    "id": 364,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～なさい/～な/～て/～ないで",
+    "def": "61. ～なさい/～な/～て/～ないで\n这四种表达在日语会话中经常出现的表示命令、禁止的用法。\n动词“ます形”＋なさい：多用于老师对学生或父母对孩子提出要求。\n动词基本形＋な：表示禁止听话人做某事。\n动词て形、动词ない形＋で：表示命令，多用于关系亲密的人之间。",
+    "examples": [
+      {
+        "jp": "それから離れないで。入らないで。お待ちください。",
+        "cn": "请不要从那离开。请不要进入。请稍等。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0364_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0364_N5-N4.mp3"
+  },
+  {
+    "id": 365,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～という",
+    "def": "62. ～という\n相当于汉语的“叫做……；所谓的……”。前面既可以接一个单独的名词，也可以接小句。既可以表示某个对方不知道的新信息，也可以是对\n主语的定义或解释。",
+    "examples": [
+      {
+        "jp": "これは「りんご」という果物です。",
+        "cn": "这是一种叫「苹果」的水果。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0365_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0365_N5-N4.mp3"
+  },
+  {
+    "id": 366,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词意志形＋と思います/と思っています",
+    "def": "63. 动词意志形＋と思います/と思っています\n动词的意志形表示说话人当场表示自己的决心、意志的表达方式。\n动词意志形＋と思います：表示说话人向听话人表示自己做某事的意志，比单纯的意志形更加礼貌。\n动词意志形＋と思っています：表示自己已经把某种意志持续了一段时间。",
+    "examples": [
+      {
+        "jp": "来年大学へ行こうと思っています。再来年日本へ留学しようと思っています。",
+        "cn": "打算明年上大学。打算后年去日本留学。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0366_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0366_N5-N4.mp3"
+  },
+  {
+    "id": 367,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "“～ので”和“～から”",
+    "def": "64. “～ので”和“～から”\n二者都表示原因、理由。\n～ので：语气较为郑重，多用于正式场合，理由偏客观。既可以接在简体形后，也可接在敬体形后。前项一般是既定事实或自然界中常理性\n的客观事实。\n～から：多用于日常会话中，理由偏主观。后项多为说话人的意志、主张、推测、想象、劝诱、请求、命令、质问等。",
+    "examples": [
+      {
+        "jp": "雨が降っているので、傘を持っていきます。",
+        "cn": "因为下雨了，所以带伞去。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0367_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0367_N5-N4.mp3"
+  },
+  {
+    "id": 368,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词基本形/动词ない形＋と",
+    "def": "65. 动词基本形/动词ない形＋と\n相当于汉语的“一……就……；如果……就会……”等。既可以表示恒常性状态、真理、反复性状态、习惯等，也可以表示发现新情况。前\n项是后项的条件，后项的句子不能是自己的意志、愿望、要求等。",
+    "examples": [
+      {
+        "jp": "毎日練習すると、上手になります。",
+        "cn": "每天练习的话，就会变好。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0368_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0368_N5-N4.mp3"
+  },
+  {
+    "id": 369,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词基本形/动词ない形＋ことがあります",
+    "def": "66. 动词基本形/动词ない形＋ことがあります\n这个语法点要和“动词た形＋ことがあります”区分记忆。\n动词基本形/动词ない形＋ことがあります：表示表示偶尔会出现某种情况，时不时地会出现某种状况。经常和“たまに”“時々”等副词搭\n配使用。\n动词た形＋ことがあります：表示曾经有过某种经历。",
+    "examples": [
+      {
+        "jp": "朝起きられないことがあります。",
+        "cn": "有时候早上起不来。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0369_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0369_N5-N4.mp3"
+  },
+  {
+    "id": 370,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "“ほど”和“ぐらい”",
+    "def": "67. “ほど”和“ぐらい”\n“数量词＋ほど”和“数量词＋ぐらい”都表示大致的数量和分量。但是表示某序列中的一点时，可以用“ぐらい”，但不能用“ほど”。比\n如，年龄后边只能用“ぐらい”，“第……个”后边只能用“ぐらい”。",
+    "examples": [
+      {
+        "jp": "この本は一時間ぐらいで読めます。その映画は二時間ほどかかります。",
+        "cn": "这本书大概一小时就能读完。那部电影要花两小时左右。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0370_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0370_N5-N4.mp3"
+  },
+  {
+    "id": 371,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～つもりです",
+    "def": "68. ～つもりです\n“动词基本形/动词ない形＋つもりです”表示说话前已经形成的意志或打算。相当于汉语的“打算……”。同“动词意志形＋と思っていま\nす”所表达的意思相同。",
+    "examples": [
+      {
+        "jp": "来月から新しく勉強するつもりです。明後日公園へ散歩するつもりです。",
+        "cn": "从下月开始打算学习。后天打算去公园散步。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0371_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0371_N5-N4.mp3"
+  },
+  {
+    "id": 372,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ことにします/～ことにしました/～ことになりました",
+    "def": "69. ～ことにします/～ことにしました/～ことになりました\n表示一种决定和打算。\n～ことにします/～ことにしました：表示说话人自己对某一事情做出的某种决心，属于个人的决定。\n～ことになりました：表示由于某种外在原因导致形成了某种决定。多用于组织等做出的决定。",
+    "examples": [
+      {
+        "jp": "今日から野菜を食べるようにすることにしました。来週引っ越すことにしました。",
+        "cn": "决定从今天开始吃蔬菜。决定下周搬家。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0372_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0372_N5-N4.mp3"
+  },
+  {
+    "id": 373,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～そうです（传闻）",
+    "def": "70. ～そうです（传闻）\n表示某种信息不是源于自己的直接感知而是别人那里听到了。相当于汉语的“据说……；听说……”。提示消息的来源时要用“によると”。\n前面接简体，不论是动词、一类形容词、二类形容词、名词，都是简体形，没有例外。",
+    "examples": [
+      {
+        "jp": "天気予報によると明日は雨が降るそうです。新しい製品が来月発売だそうです。",
+        "cn": "天气预报说明天好像要下雨。听说新产品下个月发售。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0373_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0373_N5-N4.mp3"
+  },
+  {
+    "id": 374,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～てほしい（对他人的愿望）",
+    "def": "71. ～てほしい（对他人的愿望）\n表示希望别人去做某事。可以同表示自己想做某事的“～たい”区分记忆。",
+    "examples": [
+      {
+        "jp": "子供にもっと野菜を食べてほしい。",
+        "cn": "希望孩子能多吃蔬菜。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0374_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0374_N5-N4.mp3"
+  },
+  {
+    "id": 375,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～てしまいます",
+    "def": "72. ～てしまいます\n“动词て形＋しまいます” 既可以单纯地表示动作的完成，也可以表示该动作产生的结果是令人不愉快的事情。",
+    "examples": [
+      {
+        "jp": "約束を忘れてしまいました。大事な書類をなくしてしまいました。",
+        "cn": "忘记约定了。重要的文件弄丢了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0375_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0375_N5-N4.mp3"
+  },
+  {
+    "id": 376,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～そうです（样态、推测）",
+    "def": "73. ～そうです（样态、推测）\n表示说话人对某种事物样态的观感或根据某种情形推测事态的发展。相当于汉语的\n“看上去……；好像……”。“～そうです”不仅可以放在句尾，也可以放在名词和动词前，变为“そうな＋名詞”“そうに＋動詞”。",
+    "examples": [
+      {
+        "jp": "空が暗くなって来ました。雨が降りそうです。寒くなりそうです。",
+        "cn": "天空变暗了。好像要下雨了。好像会变冷。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0376_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0376_N5-N4.mp3"
+  },
+  {
+    "id": 377,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～かしら",
+    "def": "74. ～かしら\n同“～かな”意思相近，都是一种吐露自己内心疑问的自言自语的表达方式。“～かな”多为男性使用，“～かしら”多为女性使用，显得说\n话人比较温柔。",
+    "examples": [
+      {
+        "jp": "いつ頃来るかなあ。誰が来るかしら。",
+        "cn": "什么时候来呢。谁会来呢。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0377_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0377_N5-N4.mp3"
+  },
+  {
+    "id": 378,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～てあります",
+    "def": "75. ～てあります\n“自動詞＋ています”表示一种结果的存续，而“他动词＋てあります”则表示有意进行的动作结果的的存续状态。在这个句型里不涉及动\n作的主体而只涉及动作的对象。\n76．～ておきます\n表示为做某种准备而有意识地进行的动作，可以理解为“事先……”。\n77．～てみます\n表示尝试着做某事。相当于汉语的“试着……”。\n78．～ために（目的）\n“动词基本形/名词の＋ために”表示目的，前后两句主语须保持一致。\n79．～たら\n用于表示假定条件。相当于汉语的“要是……（的话）”。其接续方式是把过去形式的“た”换成“たら”。但当前项接二类形容词和名词的过\n去否定式时要用“～でなかったら”。\n80．だけ/しか＋否定\n二者都表示“除了举出的一项外，其他都不是这样”的意思。但二者细微的差别在于在于“だけ”表示客观限定，而“しか＋否定”则包含\n有一种主观色彩，有种稍显遗憾的心情。\n81．に/のに（用途、基准）\n“名词＋に”和“动词基本形＋のに”可以用来表示用途和基准。表示用途时，后项多同“使います”等动词搭配使用；表示基准时，后项\n一般是表示评价的形容词。\n82．～ばかり/～ばかりいます\n“名词＋ばかり”表示所列举的事物全部相同，相当于汉语的“光……；尽……”；“动词て形＋ばかりいます”表示重复发生同样的事情或\n总是进行同样的动作。相当于汉语的“净是……；总是……”。",
+    "examples": [
+      {
+        "jp": "掲示板にnoticeが貼ってあります。机の上に文房具が置いてあります。",
+        "cn": "公告栏上贴着通知。桌子上放着文具。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0378_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0378_N5-N4.mp3"
+  },
+  {
+    "id": 379,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "表示假定条件的“ば”形",
+    "def": "83. 表示假定条件的“ば”形\n表示假定条件的“ば”形仅用于动词和一类形容词。",
+    "examples": [
+      {
+        "jp": "もっと勉強すれば、合格できます。",
+        "cn": "如果更加努力学习的话，就能合格。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0379_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0379_N5-N4.mp3"
+  },
+  {
+    "id": 380,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～なら",
+    "def": "84. ～なら\n表示根据对方的言谈或交谈时的现场情况来陈述自己的意见或想法，也可以向对方提出请求或忠告。后项多为判断、命令、提议等表示说话\n者主观立场的内容。\n85．～でも\n初级课程中的“～でも”主要有以下三种用法：\n①表示全面肯定。相当于汉语的“……都……”。\n②用于提示一个极端的例子。相当于汉语的“就连……；即使……”。\n③表示举例，举出几个选项中有代表性的一项。一般不用于表示过去时态的句子。",
+    "examples": [
+      {
+        "jp": "食べるなら中華料理がお勧めです。旅行するなら沖縄がいいですよ。",
+        "cn": "吃的中华料理推荐。旅行的话冲绳不错哦。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0380_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0380_N5-N4.mp3"
+  },
+  {
+    "id": 381,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～とか～とか",
+    "def": "86. ～とか～とか\n表示用于列举同样性质的几个例子。相当于汉语的“……啦，……啦”等。前项既可以接名词，也可以接句子。只能用于口语，不能用于书\n面语。",
+    "examples": [
+      {
+        "jp": "パンとかジュースとか買っていってください。",
+        "cn": "买面包或果汁之类的带去。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0381_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0381_N5-N4.mp3"
+  },
+  {
+    "id": 382,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词可能形",
+    "def": "87. 动词可能形\n动词的可能形式是表示能够进行某动作的形式，同“～ことができます”的意思相同。\n88．～ように\n“动词基本形/动词ない形＋ように”表示“为了使某种状态成立”的意思。相当于汉语的“为了……”。前项一般为非意志性的变化或状态，\n可以是非意志动词，也可以是意志动词的可能态。且前后两句的主语可以不一致。\n89．～ようになります/～ようにします\n二者都表示某种行为、状态等发生了变化。但前项接续和所表达的意思所有不同：\n～ようになります：前项接非意志性动词的“基本形”“ない形”或意志性动词的可能形式的“基本形”“ない形”。表示能力、状态、习惯等\n变成了某种状态。相当于汉语的“变得……；能够……”。\n～ようにします：前项接意志性动词的“基本形”“ない形”。表示由主观意志努力使某种行为、状况变成现实。相当于汉语的“要做到……；\n设法做到……”。在表示平时留心做某种已经成为习惯的行为时，要用“～ようにしています”。",
+    "examples": [
+      {
+        "jp": "私は日本語が話せます。",
+        "cn": "我会说日语。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0382_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0382_N5-N4.mp3"
+  },
+  {
+    "id": 383,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ために（原因、理由）",
+    "def": "90. ～ために（原因、理由）\n表示原因、理由。相当于汉语的“因为……；由于……”。前项为非意志性的事态或状态。多用于书面语或比较郑重的场合。如果前项是二类\n形容词，要用“二类形容词+な+ために”的形式；如果前项是名词则要用“名词+の+ために”。\n91．～ていきます/～てきます\n有以下四种用法：\n①接在“帰ります”“乗ります”“走ります”等表示移动的动词后面，表示以说话人为起点的移动方向。“～ていきます”表示由近及远，“～\nてきます”表示由远及近。\n②表示两个相继发生的动作。\n③“て”前面的动词表示动作主体的状况，而“～いきます/～きます”表示一种独立的动作。\n④“～てきます”在口语中常常用于描述说话人或其他人去了一个地方又回到原来的地方。相当于汉语的“去……就回来”。\n92．～ところです\n表示动作处于某种阶段，根据前接动词形式的不同而异。\n动词基本形＋ところです：表示动作即将进行。\n动词ている形＋ところです：表示动作正在进行。\n动词た形＋ところです：表示动作或事件刚刚结束。\n93．～たところです/～たばかりです\n解说：二者都表示动作或事情刚刚结束。但“～たばかりです”表示动作已经结束了较长的一段时间，而“～たところです”则表示动作行\n为结束后经过的时间极短。\n94．～始めます/～出します/～続けます/～終わります\n“动词ます形”去掉“ます”加上“始めます”表示动作、变化的开始；加上“出します”表示突然出现了某种情况；加上“続けます”表\n示动作或状态的不间断持续；加上“終わります”表示动作或行为的结束。",
+    "examples": [
+      {
+        "jp": "台風のために電車が止まりました。",
+        "cn": "因为台风电车停运了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0383_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0383_N5-N4.mp3"
+  },
+  {
+    "id": 384,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "动词的被动形式和使役形式",
+    "def": "95. 动词的被动形式和使役形式\n被动形式：指做主语的人或事物承受某种动作或影响，相当于汉语的“被……”。\n使役形式：指使役主体强制或指示动作主体进行动作，相当于汉语的“使……；让……”。\n被动使役形式：由使役形加被动形组成，表示一种被迫性的动作。",
+    "examples": [
+      {
+        "jp": "私は先生に褒められました。（被动）母は子供に勉強させました。（使役）",
+        "cn": "我被老师表扬了。（被动）妈妈让孩子学习了。（使役）"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0384_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0384_N5-N4.mp3"
+  },
+  {
+    "id": 385,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "被动形式的几种表达方式：",
+    "def": "96. 被动形式的几种表达方式：\n①动作对象做主语的被动句：名1 は名2 に动（ら）れます\n②物主做主语的被动句：名1 は名2 に名3 を动（ら）れます\n这种被动句一般表示该事物的拥有者遭到了某种麻烦或损失。\n③纯粹表示受害的被动句：名1 は名2 に动（ら）れます\n④事物做主语的被动句。名が/は动（ら）れます\n这种被动句的主体一般是某一不确定的人的群体，一般不在句中出现。",
+    "examples": [
+      {
+        "jp": "私は友達に手紙を書かれました。（直接被动）\n雨に降られました。（间接被动）",
+        "cn": "我被朋友写了信。（直接被动）我被雨淋了。（间接被动）"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0385_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0385_N5-N4.mp3"
+  },
+  {
+    "id": 386,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "使役形式的几种表达方式：",
+    "def": "97. 使役形式的几种表达方式：\n①使役主体做主语，动词为自动词时：名1 は名2 を自动（さ）せます\n②使役主体做主语，动词为他动词时：名1 は名2 に名3 を他动（さ）せます\n98．～まま\n“动词た形/动词ない形＋まま”“名词＋の＋まま”表示将理应改变的状态保持着去进行另外的动作。相当于汉语的“……着就……”。\n99．～のに\n表示逆接，指在前项的情况下发生后项是不合常理的。相当于汉语的“尽管……”。前项如果是二类形容词或名词，要用“二类形容词/名词\n＋な＋のに”的形式。\n100．～はずです/～はずがありません\n表示根据某种理由做出的某种推断，用于对所推测的内容非常有把握的情况。相当于汉语的“应该……/不应该……”。前项如果是二类形容\n词，要用“二类形容词＋な＋はずです/はずがありません”的形式；如果前项是名词，则要用“名词＋の＋はずです/はずがありません”\n的形式。\n101．～やすいです/～にくいです\n“动词ます形”去掉“ます”加上“やすいです”表示某种事物有“易于……”的倾向；“动词ます形”去掉“ます”加上“にくいです”\n表示某种事物有“难于……”的倾向。\n102．～ようです/～みたいです（推测）\n二者都表示根据说话人感知的某种情况进行推测，相当于汉语的“好像……”。“～みたいです”是较为随便的说话，多用于口语中。当二类\n形容词和名词要加“～ようです”时要用“二类形容词＋な＋ようです”“名词＋の＋ようです”的形式；加“～みたいです”时要把其简体\n形的“だ”换成“～みたいです”。\n103．～らしいです\n既可以表示根据某种观察到的情况进行推测，也可以用来婉转的叙述听来的信息。相当于汉语的“好像……；据说……”。前项接二类形容词\n或名词时要把其简体形的“だ”换成“～らしいです”。\n104．～過ぎます\n“动词ます形”去掉“ます”加上“過ぎます”表示某种动作或事物的性质超过了正常的量或程度。相当于汉语的“太……；过……”。",
+    "examples": [
+      {
+        "jp": "母は子供に野菜を食べさせました。（使役）\n先生は学生に作文を書かせました。（使役）",
+        "cn": "妈妈让孩子吃了蔬菜。（使役）老师让学生写了作文。（使役）"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0386_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0386_N5-N4.mp3"
+  },
+  {
+    "id": 387,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ていきます/～てきました",
+    "def": "105. ～ていきます/～てきました\n表示以时间为基准，动作的持续到性质、状态的变化。“～ていきます”表示从现在到未来；“～てきました”表示从过去到现在。",
+    "examples": [
+      {
+        "jp": "これから益々頑張っていきます。昔と比べてとても良くなりました。",
+        "cn": "今后会更加努力的。跟以前比好多了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0387_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0387_N5-N4.mp3"
+  },
+  {
+    "id": 388,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～し～し",
+    "def": "106. ～し～し\n用于叙述并列的几个事项。其前项既可以是简体形，也可以是敬体形。前项如果是二类形容词或名词，要用“二类形容词/名词＋だ＋し”的\n形式。\n107．～ば～ほど\n表示某性质的程度与其相关的性质、动作等成正比例关系。相当于汉语的“越来越……”。",
+    "examples": [
+      {
+        "jp": "この店は料理も美味しいし、値段も安いし、よく利用しています。",
+        "cn": "这家店菜好吃，价格便宜，我经常去。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0388_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0388_N5-N4.mp3"
+  },
+  {
+    "id": 389,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ようです/～みたいです（比喻）",
+    "def": "108. ～ようです/～みたいです（比喻）\n二者除了可以表示推测，还可以表示比喻。相当于汉语的“仿佛……；好像……”。多与副词“まるで”等搭配使用。除了可以用在句尾，也\n可以在句中以“～ように/～みたいに”的形式修饰名词、动词或形容词。\n109．名1＋らしい＋名2\n表示“名词2”具有“名词1”的典型特征。多与副词“いかにも”等搭配使用。如果二者为同一个名词，则表示“真正意义上的……；像样\n的……”。\n110．～間/～間に\n相当于汉语的“在……时候”。\n动词简体形/名词の＋間：表示某种行为或事态持续的时间段，后项可以跟表示动作持续的“ている/ていた”。常与副词“ずっと”搭配使用。\n动词简体形/名词の＋間に：表示在某段时间范围内完成了某动作或行为，所以后面一般跟瞬间性动词。\n111．～のではないでしょうか/～んしゃないですか\n二者都是婉转陈述意见的表达。相当于汉语的“不是……吗”，表达的是一种委婉的肯定。“んしゃないですか”的礼貌程度比“のではない\nでしょうか”略低一些。",
+    "examples": [
+      {
+        "jp": "彼の顔はりんごのようです。",
+        "cn": "他的脸像苹果一样。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0389_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0389_N5-N4.mp3"
+  },
+  {
+    "id": 390,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "日语中的敬语",
+    "def": "112. 日语中的敬语\n敬语用于对会话中涉及的人物或者听话者表示敬意。现代日语的敬语可以分为下列三类：\n尊他语：用抬高会话中的人物或听话人或听话人一方的方式表示敬意。\n自谦语：用压低说话人自身或说话人一方的方式表示敬意。\n礼貌语：通过使用“です”“ます”等礼貌的说法，表示对听话人的敬意。",
+    "examples": [
+      {
+        "jp": "お客様、お飲み物はいかがなさいますか。",
+        "cn": "客人，您想喝点什么？"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0390_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0390_N5-N4.mp3"
+  },
+  {
+    "id": 391,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "“尊他语”的几种表达方式",
+    "def": "113. “尊他语”的几种表达方式\n①お/ご＋动词ます形去掉ます+になります\n尊他语的一种表达形式。这种句式只适用于“一类动词”和“二类动词”，且如果动词的“ます”形去掉“ます”后只剩一个音节的话，也不\n能使用这种形式。比如“見ます”“寝ます”等。\n②お＋动词ます形＋ください\nご＋三类动词的汉字部分＋ください\n表示劝说听话人做有益于听话人或有益于公共利益的事情。一类动词和二类动词的“ます”形去掉“ます”后只剩一个音节的动词和三类动\n词的“します”“来ます”不能使用这种形式。\n③动词的被动形式表尊敬\n这种用法与动词的被动形式不同，这是单纯地将原句的动词改为“～（ら）れます”，不改变句子成分的位置及助词等。",
+    "examples": [
+      {
+        "jp": "社長はもうお帰りになりました。",
+        "cn": "社长已经回去了。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0391_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0391_N5-N4.mp3"
+  },
+  {
+    "id": 392,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "“自谦语”表达方式",
+    "def": "114. “自谦语”表达方式\n①お＋动词ます形＋します\nご＋三类动词的汉字部分＋します\n自谦语中用得最多的一种形式。一类动词和二类动词的“ます”形去掉“ます”后只剩一个音节的动词和三类动词的“します”“来ます”不\n能使用这种形式。\n②～（さ）せていただきます\n表示“请允许我做某事”。日常生活中，这个句型使用的频率非常高，其自谦程度比“お/ご～します”要高。在非常礼貌地询问对方是否允\n许自己做某事时可以用“～（さ）せていただけますか”“～（さ）せていただけませんか”。",
+    "examples": [
+      {
+        "jp": "私がご案内いたします。",
+        "cn": "我来为您带路。"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0392_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0392_N5-N4.mp3"
+  },
+  {
+    "id": 393,
+    "level": "N5-N4",
+    "lv_label": "N5-N4",
+    "title": "～ていただけますか",
+    "def": "115. ～ていただけますか\n表示请求对方为自己做某事。更礼貌的说法为“～ていただけませんか”。\n《新版标准日本语（中级）》知识拆解图\n无例句版\n中级篇（116~275）",
+    "examples": [
+      {
+        "jp": "この荷物を持っていただけますか。",
+        "cn": "能帮我拿一下这个行李吗？"
+      }
+    ],
+    "audio_files": [
+      "grammar_audio/0393_N5-N4.mp3"
+    ],
+    "audioFile": "grammar_audio/0393_N5-N4.mp3"
+  }
+]

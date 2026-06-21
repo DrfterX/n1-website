@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>JLPT N1 文法 · 393 条核心语法 v8.4</title>
+<style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#0f172a;color:#e2e8f0;min-height:100vh}
+.header{background:linear-gradient(135deg,#1e3a5f,#0c1929);padding:24px 20px;text-align:center;border-bottom:2px solid #334155}
+.header h1{font-size:28px;color:#f1f5f9;margin-bottom:6px;letter-spacing:1px}
+.subtitle{font-size:14px;color:#94a3b8}
+.badges{display:flex;justify-content:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+.badge{padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.badge.N1{background:rgba(239,68,68,.2);color:#fca5a5;border:1px solid rgba(239,68,68,.3)}
+.badge.N2{background:rgba(59,130,246,.2);color:#93c5fd;border:1px solid rgba(59,130,246,.3)}
+.badge.N3{background:rgba(168,85,247,.2);color:#d8b4fe;border:1px solid rgba(168,85,247,.3)}
+.badge.N5-N4{background:rgba(34,197,94,.2);color:#86efac;border:1px solid rgba(34,197,94,.3)}
+.controls{padding:16px 20px;max-width:800px;margin:0 auto;position:sticky;top:0;z-index:100;background:#0f172a}
+.search-box{width:100%;padding:12px 16px;border-radius:12px;border:1px solid #334155;background:#1e293b;color:#e2e8f0;font-size:15px;outline:none}
+.search-box:focus{border-color:#60a5fa;box-shadow:0 0 0 3px rgba(96,165,250,.15)}
+.filter-btns{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.filter-btn{padding:6px 16px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#cbd5e1;cursor:pointer;font-size:13px}
+.filter-btn.active{background:#3b82f6;color:#fff;border-color:#3b82f6}
+.filter-btn:hover:not(.active){background:#334155}
+.card-container{max-width:800px;margin:0 auto;padding:0 20px 40px}
+.loading{text-align:center;padding:60px 20px;color:#94a3b8;font-size:16px}
+.spinner{width:40px;height:40px;border:3px solid #334155;border-top-color:#3b82f6;border-radius:50%;animation:spin 1s linear infinite;margin:0 auto 16px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.card{background:#1e293b;border-radius:12px;margin-bottom:12px;border:1px solid #334155;overflow:hidden;transition:all .2s}
+.card:hover{border-color:#475569;transform:translateY(-1px)}
+.card-header{padding:16px 20px;display:flex;align-items:center;gap:12px;cursor:pointer;user-select:none}
+.card-number{font-size:13px;color:#64748b;font-weight:600;min-width:32px;text-align:right}
+.card-title{flex:1;font-size:17px;font-weight:600;color:#f1f5f9}
+.card-level{padding:2px 10px;border-radius:6px;font-size:11px;font-weight:700}
+.card-level.N1{background:rgba(239,68,68,.15);color:#f87171}
+.card-level.N2{background:rgba(59,130,246,.15);color:#60a5fa}
+.card-level.N3{background:rgba(168,85,247,.15);color:#c084fc}
+.card-level.N5-N4{background:rgba(34,197,94,.15);color:#4ade80}
+.card-expand{color:#64748b;font-size:18px;transition:transform .2s}
+.card.open .card-expand{transform:rotate(180deg)}
+.card-body{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.card.open .card-body{max-height:1000px}
+.card-content{padding:0 20px 20px}
+.definition{font-size:14px;line-height:1.8;color:#94a3b8;margin-bottom:16px;padding:12px;background:rgba(0,0,0,.2);border-radius:8px;white-space:pre-wrap}
+.example-block{margin-bottom:14px}
+.example-jp{font-size:16px;color:#e2e8f0;margin-bottom:4px;display:flex;align-items:flex-start;gap:10px}
+.play-btn{width:32px;height:32px;border-radius:50%;border:none;background:linear-gradient(135deg,#3b82f6,#2563eb);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:12px;transition:all .2s;flex-shrink:0}
+.play-btn:hover{background:linear-gradient(135deg,#60a5fa,#3b82f6);transform:scale(1.1)}
+.play-btn.playing{background:linear-gradient(135deg,#ef4444,#dc2626);animation:pulse 1s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+.example-cn{font-size:14px;color:#64748b;padding-left:42px}
+.audio-status{font-size:11px;color:#475569;margin-top:6px;padding-left:42px}
+@media(max-width:600px){.header h1{font-size:22px}.card-title{font-size:15px}.card-header{padding:12px 16px}.card-content{padding:0 16px 16px}.example-cn{padding-left:0}}</style></head><body>
+<div class="header">
+<h1>JLPT N1 文法 · 393 条核心语法</h1>
+<div class="subtitle">v8.4 — 数据分离加载版</div>
+<div class="badges">
+<span class="badge N1">N1 121</span>
+<span class="badge N2">N2 100</span>
+<span class="badge N3">N3 84</span>
+<span class="badge N5-N4">N5-N4 88</span>
+</div></div>
+<div class="controls">
+<input type="text" class="search-box" id="search" placeholder="搜索语法序号、句型、中文释义..." oninput="filterCards()">
+<div class="filter-btns">
+<button class="filter-btn active" onclick="setFilter('all',this)">全部</button>
+<button class="filter-btn" onclick="setFilter('N1',this)">N1</button>
+<button class="filter-btn" onclick="setFilter('N2',this)">N2</button>
+<button class="filter-btn" onclick="setFilter('N3',this)">N3</button>
+<button class="filter-btn" onclick="setFilter('N5-N4',this)">N5-N4</button>
+</div></div>
+<div class="loading" id="loading"><div class="spinner"></div>正在加载 393 条语法数据...</div>
+<div class="card-container" id="cards" style="display:none"></div>
+<script>var DATA=null,currentFilter="all",audioEl=null,curId=null;
+fetch("grammar_data.json").then(function(r){return r.json()}).then(function(d){
+  DATA=d;document.getElementById("loading").style.display="none";
+  document.getElementById("cards").style.display="";renderCards();
+}).catch(function(e){console.error("Load failed:",e);
+  document.getElementById("loading").innerHTML="❌ 数据加载失败: "+e});
+
+var ctr=document.getElementById("cards");
+function esc(s){return String(s||"").replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function renderCards(){
+  DATA.forEach(function(item){
+    var card=document.createElement("div");
+    card.className="card";
+    card.dataset.id=item.id;
+    card.dataset.level=item.level;
+    card.dataset.title=(item.title+" "+(item.def||"")).toLowerCase();
+    var exHtml="",hasAud=!!(item.examples&&item.examples.length&&item.audioFile);
+    item.examples.forEach(function(ex){
+      var pb=hasAud?'<button class="play-btn" onclick="playAudio(event,this)" data-src="'+esc(item.audioFile)+'" data-id="'+item.id+'">&#9654;</button>':'';
+      exHtml+='<div class="example-block"><div class="example-jp">'+pb+esc(ex.jp)+'</div><div class="example-cn">'+esc(ex.cn)+'</div></div>';
+    });
+    var defEsc=esc(item.def||"");
+    var astText=hasAud?'🎧 点击 ▶ 播放':'暂无音频';
+    card.innerHTML='<div class="card-header" onclick="toggleCard(this.parentElement)">'
+      +'<span class="card-number">#'+item.id+'</span>'
+      +'<span class="card-title">'+esc(item.title)+'</span>'
+      +'<span class="card-level '+item.level+'">'+item.level+'</span>'
+      +'<span class="card-expand">&#9660;</span></div>'
+      +'<div class="card-body"><div class="card-content">'
+      +'<div class="definition">'+defEsc+'</div>'
+      +exHtml
+      +'<div class="audio-status">'+astText+'</div></div></div>';
+    ctr.appendChild(card);
+  });
+}
+function toggleCard(c){c.classList.toggle("open")}
+function setFilter(lvl,btn){currentFilter=lvl;document.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active')});btn.classList.add('active');filterCards()}
+function filterCards(){
+  if(!DATA)return;
+  var query=document.getElementById("search").value.toLowerCase().trim(),vis=0;
+  DATA.forEach(function(item){
+    var card=ctr.querySelector('[data-id="'+item.id+'"]');
+    if(!card)return;
+    var ml=currentFilter==="all"||item.level===currentFilter;
+    var ts=(card.dataset.title||"").includes(query);
+    if(ml&&ts){card.style.display="";vis++}else{card.style.display="none"}
+  });
+}
+function playAudio(evt,btn){
+  evt.stopPropagation();
+  var src=btn.getAttribute("data-src"),id=parseInt(btn.getAttribute("data-id"));
+  if(audioEl&&curId===id){audioEl.pause();audioEl=null;curId=null;btn.classList.remove("playing");btn.innerHTML="&#9654;";return}
+  if(audioEl){audioEl.pause();document.querySelectorAll(".play-btn.playing").forEach(function(b){b.classList.remove("playing");b.innerHTML="&#9654;"})}
+  audioEl=new Audio(src);curId=id;btn.classList.add("playing");btn.innerHTML="&#9208;";
+  audioEl.play().catch(function(e){console.log("Audio fail:",e);btn.classList.remove("playing");btn.innerHTML="&#9654;"});
+  audioEl.onended=function(){btn.classList.remove("playing");btn.innerHTML="&#9654;";curId=null};
+}</script></body></html>

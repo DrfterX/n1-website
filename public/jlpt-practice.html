@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>N1 听力真题训练</title>
+<link rel="stylesheet" href="shared/theme.css">
+<style>
+.ex-select { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.ex-btn {
+  padding: 8px 14px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--card-bg); color: var(--text); cursor: pointer;
+  font-size: 13px; transition: all 0.2s;
+}
+.ex-btn:hover { background: var(--hover); border-color: #3498db; }
+.ex-btn.active { background: #3498db; color: #fff; border-color: #3498db; }
+.audio-bar {
+  background: var(--card-bg); border-radius: 12px; padding: 16px;
+  margin-bottom: 16px; box-shadow: 0 2px 8px var(--shadow);
+  display: flex; align-items: center; gap: 12px;
+}
+.audio-bar audio { flex: 1; min-width: 0; }
+.q-block {
+  background: var(--card-bg); border: 1px solid var(--border);
+  border-radius: 10px; padding: 16px; margin-bottom: 12px;
+}
+.q-num { font-weight: 700; color: var(--primary); margin-bottom: 6px; font-size: 0.9em; }
+.q-text { font-weight: 500; margin-bottom: 12px; line-height: 1.6; }
+.opts { display: flex; flex-direction: column; gap: 8px; }
+.opt-btn {
+  padding: 10px 14px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--card-bg); color: var(--text); cursor: pointer;
+  text-align: left; transition: all 0.2s; font-size: 0.95em;
+}
+.opt-btn:hover:not(.disabled) { background: var(--hover); border-color: #3498db; }
+.opt-btn.selected { background: rgba(52,152,219,.15); color: #3498db; border-color: #3498db; }
+.opt-btn.correct { background: var(--success-bg) !important; color: var(--success) !important; border-color: var(--success) !important; }
+.opt-btn.wrong { background: var(--wrong-bg) !important; color: var(--wrong) !important; border-color: var(--wrong) !important; }
+.opt-btn.disabled { cursor: default; opacity: 0.7; }
+.show-ans-btn {
+  background: var(--primary); color: #fff; border: none;
+  padding: 6px 16px; border-radius: 8px; font-size: 0.85em;
+  cursor: pointer; margin-top: 10px; transition: all 0.2s;
+}
+.show-ans-btn:hover { opacity: 0.85; }
+.transcript-box {
+  background: var(--card-bg); border: 1px solid var(--border);
+  border-radius: 10px; padding: 16px; margin-top: 16px;
+  display: none; white-space: pre-wrap; line-height: 1.8; font-size: 0.9em;
+  max-height: 400px; overflow-y: auto;
+}
+.transcript-box.show { display: block; }
+.transcript-toggle {
+  background: var(--hover); color: var(--text); border: 1px solid var(--border);
+  padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 0.9em;
+  margin-top: 12px; transition: all 0.2s;
+}
+.transcript-toggle:hover { background: var(--border); }
+.vocab-box {
+  background: var(--card-bg); border: 1px solid var(--border);
+  border-radius: 10px; padding: 16px; margin-top: 12px;
+}
+.vocab-box h4 { color: var(--primary); margin-bottom: 8px; }
+.vocab-box .word { display: inline-block; background: var(--tag-bg); color: var(--tag-text); padding: 4px 10px; border-radius: 8px; margin: 4px; font-size: 0.85em; }
+.stats-bar {
+  display: flex; gap: 20px; justify-content: center; padding: 12px;
+  background: var(--card-bg); border-radius: 10px; margin-bottom: 16px;
+  box-shadow: 0 2px 8px var(--shadow);
+}
+.stat-item { text-align: center; }
+.stat-item .stat-label { font-size: 0.8em; color: var(--text-light); }
+.stat-item .stat-val { font-size: 1.3em; font-weight: 700; color: var(--primary); }
+.back-link {
+  position: absolute; left: 20px; top: 50%; transform: translateY(-50%);
+  color: rgba(255,255,255,.6); text-decoration: none; font-size: 14px;
+  padding: 6px 12px; border: 1px solid rgba(255,255,255,.2);
+  border-radius: 8px; transition: all 0.2s;
+}
+.back-link:hover { color: #fff; background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.4); }
+.footer { text-align: center; padding: 20px; color: var(--text-light); font-size: 0.85em; }
+@media(max-width:600px) {
+  .header h1 { font-size: 1.4em; }
+  .container { padding: 20px 12px; }
+  .back-link { left: 12px; padding: 4px 8px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <a class="back-link" href="index.html">← 首页</a>
+  <button class="theme-btn" onclick="toggleTheme()">🌙 主题</button>
+  <h1>N1 听力真题训练</h1>
+  <p>28套历年真题 · 互动刷题 · 即时反馈</p>
+</div>
+<div class="container">
+<div class="stats-bar" id="stats-bar">
+  <div class="stat-item"><div class="stat-label">已答</div><div class="stat-val" id="stat-done">0</div></div>
+  <div class="stat-item"><div class="stat-label">正确</div><div class="stat-val" id="stat-correct">0</div></div>
+  <div class="stat-item"><div class="stat-label">正确率</div><div class="stat-val" id="stat-rate">--</div></div>
+</div>
+<div class="ex-select" id="ex-select"></div>
+<div id="content"><p style="text-align:center;color:var(--text-light);padding:40px;">加载中...</p></div>
+</div>
+<div class="footer">© 2026 日语N1备考中心</div>
+
+<script>
+let DATA = {}, TRANSCRIPT = {}, currentEx = null, answers = {};
+
+async function init() {
+  const [d, t] = await Promise.all([
+    fetch('listening_data.json').then(r => r.json()),
+    fetch('transcript_data.json').then(r => r.json())
+  ]);
+  DATA = d; TRANSCRIPT = t;
+  renderExSelect();
+  selectEx('1');
+}
+
+function renderExSelect() {
+  const el = document.getElementById('ex-select');
+  el.innerHTML = Object.entries(DATA).map(([k,v]) =>
+    `<button class="ex-btn" data-ex="${k}" onclick="selectEx('${k}')">${k}. ${v.title.replace('N1 听力真题','')} <small>(${v.date})</small></button>`
+  ).join('');
+}
+
+function selectEx(id) {
+  currentEx = id;
+  document.querySelectorAll('.ex-btn').forEach(b => b.classList.toggle('active', b.dataset.ex === id));
+  const ex = DATA[id];
+  if (!ex) return;
+  answers = {};
+  let html = `<div class="audio-bar">
+    <span>🔊</span>
+    <audio controls src="audio/n1-ex-${id}.mp3"></audio>
+  </div>`;
+  ex.qs.forEach((q, i) => {
+    const labels = ['A','B','C','D'];
+    html += `<div class="q-block">
+      <div class="q-num">第${i+1}题</div>
+      <div class="q-text">${q.q}</div>
+      <div class="opts">${q.opts.map((o,j) =>
+        `<button class="opt-btn" data-q="${i}" data-opt="${j+1}" onclick="selectOpt(this,${i},${j+1},${q.ans})">${labels[j]}. ${o}</button>`
+      ).join('')}</div>
+      <button class="show-ans-btn" onclick="showAnswer(this,${i},${q.ans})">显示答案</button>
+    </div>`;
+  });
+  if (ex.vocab && ex.vocab.length) {
+    html += `<div class="vocab-box"><h4>📝 重点词汇</h4>${ex.vocab.map(w => `<span class="word">${w}</span>`).join('')}</div>`;
+  }
+  if (TRANSCRIPT[id]) {
+    html += `<button class="transcript-toggle" onclick="toggleTranscript(this)">📄 显示原文</button>
+    <div class="transcript-box">${TRANSCRIPT[id]}</div>`;
+  }
+  document.getElementById('content').innerHTML = html;
+  updateStats();
+}
+
+function selectOpt(btn, qi, opt, ans) {
+  if (btn.classList.contains('disabled')) return;
+  const parent = btn.parentElement;
+  parent.querySelectorAll('.opt-btn').forEach(b => {b.classList.add('disabled'); b.classList.remove('selected');});
+  btn.classList.add('selected');
+  answers[qi] = opt;
+  if (opt === ans) btn.classList.add('correct');
+  else { btn.classList.add('wrong'); parent.querySelector(`.opt-btn[data-opt="${ans}"]`).classList.add('correct'); }
+  updateStats();
+}
+
+function showAnswer(btn, qi, ans) {
+  const parent = btn.closest('.q-block').querySelector('.opts');
+  if (answers[qi] !== undefined) return;
+  parent.querySelectorAll('.opt-btn').forEach(b => b.classList.add('disabled'));
+  parent.querySelector(`.opt-btn[data-opt="${ans}"]`).classList.add('correct');
+  answers[qi] = -1;
+  updateStats();
+}
+
+function toggleTranscript(btn) {
+  const box = btn.nextElementSibling;
+  box.classList.toggle('show');
+  btn.textContent = box.classList.contains('show') ? '📄 隐藏原文' : '📄 显示原文';
+}
+
+function updateStats() {
+  if (!currentEx) return;
+  const ex = DATA[currentEx];
+  const total = ex.qs.length;
+  let done = 0, correct = 0;
+  ex.qs.forEach((q, i) => {
+    if (answers[i] !== undefined) { done++; if (answers[i] === q.ans) correct++; }
+  });
+  document.getElementById('stat-done').textContent = done;
+  document.getElementById('stat-correct').textContent = correct;
+  document.getElementById('stat-rate').textContent = done > 0 ? Math.round(correct/done*100) + '%' : '--';
+}
+
+init();
+</script>
+<script src="shared/theme.js"></script>
+</body>
+</html>
